@@ -1598,6 +1598,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Kortenaer monitor | Unit designer: Ajac. | [Mini, 20 mm tall](stl/solaris7-ship-103-mini.zip)<br>[Display, 71 mm tall](stl/solaris7-ship-103-display.zip) |
 | Langston | Unit designer: Ajac. | [Mini, 21 mm tall](stl/solaris7-ship-166-mini.zip)<br>[Display, 74 mm tall](stl/solaris7-ship-166-display.zip) |
 | Leopard SKDS Assault | Unit designer: User K.K. | [AeroTech size, 10 parts for an official Leopard 22 mm long](stl/solaris7-ship-533-mini.zip)<br>[BattleMech size, 10 parts for an official Leopard 232 mm long](stl/solaris7-ship-533-battlemech.zip) |
+| Leopard-SKDS VISM | Unit designer: User K.K. | [AeroTech size, 9 parts for an official Leopard 22 mm long](stl/solaris7-ship-534-mini.zip)<br>[BattleMech size, 9 parts for an official Leopard 232 mm long](stl/solaris7-ship-534-battlemech.zip) |
 | Leyte Gulf Battlecruiser | Unit designer: Anthony. | [Mini, 23 mm tall](stl/solaris7-ship-48-mini.zip)<br>[Display, 80 mm tall](stl/solaris7-ship-48-display.zip) |
 | Libertad class Corvette Block II | Unit designer: serack. | [Mini, 22 mm tall](stl/solaris7-ship-1293-mini.zip)<br>[Display, 79 mm tall](stl/solaris7-ship-1293-display.zip) |
 | Lion Rampant SKDS | Unit designer: User K.K. | [AeroTech size, 31 mm tall](stl/solaris7-ship-531-mini.zip)<br>[BattleMech size, 349 mm at its longest, in 8 parts](stl/solaris7-ship-531-battlemech.zip) |
