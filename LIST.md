@@ -283,9 +283,6 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Cricket CKR-1T | Unit designer: Toodles. | [Mini, 32 mm tall](stl/solaris7-7755-mini.zip)<br>[Display, 114 mm tall](stl/solaris7-7755-display.zip) |
 | Cricket CRT-C4 | Unit designer: Snow Cheetah. | [Mini, 36 mm tall](stl/cricket-mini.zip)<br>[Display, 128 mm tall](stl/cricket-display.zip) |
 | Crimson Eagle CRM-1 | Unit designer: Vereth. | [Mini, 42 mm tall](stl/crimsoneagle-mini.zip)<br>[Display, 149 mm tall](stl/crimsoneagle-display.zip) |
-| Crockett IIC 3 | Unit designer: unknown. Original design art: Paul Pounds. | [Mini, 38 mm tall](stl/crockett2c-mini.zip)<br>[Display, 136 mm tall](stl/crockett2c-display.zip) |
-| Crockett IIC 3 ECM | Unit designer: unknown. Original design art: Paul Pounds. | [Mini, 38 mm tall](stl/crockett2cecm-mini.zip)<br>[Display, 136 mm tall](stl/crockett2cecm-display.zip) |
-| Crockett IIC 3 TAG | Unit designer: unknown. Original design art: Paul Pounds. | [Mini, 38 mm tall](stl/crockett2ctag-mini.zip)<br>[Display, 136 mm tall](stl/crockett2ctag-display.zip) |
 | Crossbow Archer CLB-4M | Unit designer: 幸福氷菓. | [Mini, 34 mm tall](stl/bcg3025-crossbow-archer-clb-4m-mini.zip)<br>[Display, 120 mm tall](stl/bcg3025-crossbow-archer-clb-4m-display.zip) |
 | Crucible CRB-1L | Unit designer: Lonely Coyote. | [Mini, 38 mm tall](stl/solaris7-2577-mini.zip)<br>[Display, 135 mm tall](stl/solaris7-2577-display.zip) |
 | Cruel Wind CRW-1B | Unit designer: Foresta. | [Mini, 41 mm tall](stl/bcg3025-cruel-wind-crw-1b-mini.zip)<br>[Display, 146 mm tall](stl/bcg3025-cruel-wind-crw-1b-display.zip) |
@@ -1428,26 +1425,9 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Typhoon NARC | Unit designer: unknown. | [Mini, 35 mm tall](stl/fw-typhoon-narc-mini.zip)<br>[Display, 124 mm tall](stl/fw-typhoon-narc-display.zip) |
 | Tyr TR-275 | Unit designer: Spartan. | [Mini, 39 mm tall](stl/solaris7-4461-mini.zip)<br>[Display, 139 mm tall](stl/solaris7-4461-display.zip) |
 | Tyrant TYN-4T | Unit designer: Lonely Coyote. | [Mini, 38 mm tall](stl/solaris7-8401-mini.zip)<br>[Display, 137 mm tall](stl/solaris7-8401-display.zip) |
-| UberUrbie UM-Q-R99-LAM | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 25 mm tall](stl/uberurbie-mini.zip)<br>[Display, 88 mm tall](stl/uberurbie-display.zip) |
-| UberUrbie UM-Q-R99-LAM: airMech mode | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 21 mm tall](stl/uberurbiea-mini.zip)<br>[Display, 74 mm tall](stl/uberurbiea-display.zip) |
-| UberUrbie UM-Q-R99-LAM: fighter mode | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 20 mm tall](stl/uberurbief-mini.zip)<br>[Display, 70 mm tall](stl/uberurbief-display.zip) |
-| UberUrbie UM-Q-R99R-LAM | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 25 mm tall](stl/racoflam-mini.zip)<br>[Display, 88 mm tall](stl/racoflam-display.zip) |
-| UberUrbie UM-Q-R99R-LAM: airMech mode | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 21 mm tall](stl/racoflama-mini.zip)<br>[Display, 74 mm tall](stl/racoflama-display.zip) |
-| UberUrbie UM-Q-R99R-LAM: fighter mode | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 20 mm tall](stl/racoflamf-mini.zip)<br>[Display, 70 mm tall](stl/racoflamf-display.zip) |
 | Undertaker UNDTKR-S | Unit designer: unknown. | [Mini, 50 mm tall](stl/puntonadir-undertaker-undtkr-s-mini.zip)<br>[Display, 180 mm tall](stl/puntonadir-undertaker-undtkr-s-display.zip) |
 | Urban Champion UC-03S | Unit designer: Shotaro. | [Mini, 42 mm tall](stl/bcg3025-urban-champion-uc-03s-mini.zip)<br>[Display, 150 mm tall](stl/bcg3025-urban-champion-uc-03s-display.zip) |
 | Urban Guardian I UG-R100 | Unit designer: Rifleman Taro. | [Mini, 34 mm tall](stl/bcg3025-urban-guardian-i-ug-r100-mini.zip)<br>[Display, 121 mm tall](stl/bcg3025-urban-guardian-i-ug-r100-display.zip) |
-| UrbanMech II UM-R2-O A | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 24 mm tall](stl/urban2a-mini.zip)<br>[Display, 84 mm tall](stl/urban2a-display.zip) |
-| UrbanMech II UM-R2-O B | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 24 mm tall](stl/urban2b-mini.zip)<br>[Display, 84 mm tall](stl/urban2b-display.zip) |
-| UrbanMech II UM-R2-O C | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 24 mm tall](stl/urban2c-mini.zip)<br>[Display, 84 mm tall](stl/urban2c-display.zip) |
-| UrbanMech II UM-R2-O D | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 24 mm tall](stl/urban2d-mini.zip)<br>[Display, 84 mm tall](stl/urban2d-display.zip) |
-| UrbanMech II UM-R2-O Prime | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 24 mm tall](stl/urban2-mini.zip)<br>[Display, 84 mm tall](stl/urban2-display.zip) |
-| UrbanMech IIC Omni Prototype A | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 24 mm tall](stl/urbaniica-mini.zip)<br>[Display, 86 mm tall](stl/urbaniica-display.zip) |
-| UrbanMech IIC Omni Prototype B | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 24 mm tall](stl/urbaniicb-mini.zip)<br>[Display, 86 mm tall](stl/urbaniicb-display.zip) |
-| UrbanMech IIC Omni Prototype C | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 24 mm tall](stl/urbaniicc-mini.zip)<br>[Display, 86 mm tall](stl/urbaniicc-display.zip) |
-| UrbanMech IIC Omni Prototype D | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 24 mm tall](stl/urbaniicd-mini.zip)<br>[Display, 86 mm tall](stl/urbaniicd-display.zip) |
-| UrbanMech IIC Omni Prototype Prime | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 24 mm tall](stl/urbaniic-mini.zip)<br>[Display, 86 mm tall](stl/urbaniic-display.zip) |
-| Urbie Lite UM-R59 | Unit designer: PaleRider's UberUrbie Brigade. | [Mini, 19 mm tall](stl/urbielite-mini.zip)<br>[Display, 67 mm tall](stl/urbielite-display.zip) |
 | Urian URN-5I | Unit designer: Sven Fuhrken. | [Mini, 36 mm tall](stl/oldbt-urn-5i-mini.zip)<br>[Display, 129 mm tall](stl/oldbt-urn-5i-display.zip) |
 | Valfodr VAR-6F | Unit designer: kazuto. | [Mini, 41 mm tall](stl/bcg3025-valfodr-var-6f-mini.zip)<br>[Display, 145 mm tall](stl/bcg3025-valfodr-var-6f-display.zip) |
 | Vanaheim VAN-M1S | Unit designer: User J.V. | [Mini, 38 mm tall](stl/solaris7-7212-mini.zip)<br>[Display, 135 mm tall](stl/solaris7-7212-display.zip) |

@@ -14,6 +14,9 @@ Each file in `stl/` is a zip.
 | `-display.zip` | The same model, about 3.5 times as tall |
 | `-battlemech.zip` | A DropShip at 1:285, to stand beside the 'Mechs, in parts for a 220 x 220 mm bed. How long it is comes from its tonnage and is an estimate |
 
+There is no full model of an official unit here. For a fan version of one, the zip holds only the parts that differ, to put on the official
+miniature; [LIST.md](LIST.md) names the length of the miniature they fit.
+
 Nobody has test-printed them yet. Print the minis in resin, and add supports under the arms, the guns and other parts that hang free.
 
 ## Whose work this is
