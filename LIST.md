@@ -1555,11 +1555,11 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Arsenal | Unit designer: Malakar. | [Mini, 22 mm tall](stl/solaris7-bay-article-arsenal-mini.zip)<br>[Display, 78 mm tall](stl/solaris7-bay-article-arsenal-display.zip) |
 | Aviary class Shipyard | Unit designer: User S.D. | [Mini, 24 mm tall](stl/solaris7-ship-803-mini.zip)<br>[Display, 84 mm tall](stl/solaris7-ship-803-display.zip) |
 | Baby Escort Carrier | Unit designer: Ajac. | [Mini, 20 mm tall](stl/solaris7-ship-37-mini.zip)<br>[Display, 71 mm tall](stl/solaris7-ship-37-display.zip) |
-| Behemoth BV III | Unit designer: serack. | [AeroTech size, 13 parts for an official Behemoth 48 mm long](stl/solaris7-ship-1377-mini.zip) |
-| Behemoth CV | Unit designer: serack. | [AeroTech size, 14 parts for an official Behemoth 48 mm long](stl/solaris7-ship-1376-mini.zip) |
-| Behemoth CV II | Unit designer: serack. | [AeroTech size, 15 parts for an official Behemoth 48 mm long](stl/solaris7-ship-1379-mini.zip) |
-| Behemoth CV III | Unit designer: serack. | [AeroTech size, 16 parts for an official Behemoth 48 mm long](stl/solaris7-ship-1378-mini.zip) |
-| Behemotha CVIII | Unit designer: serack. | [AeroTech size, 23 parts for an official Behemoth 48 mm long](stl/solaris7-ship-1380-mini.zip) |
+| Behemoth BV III | Unit designer: serack. | [AeroTech size, 13 parts for an official Behemoth 48 mm from nose to tail](stl/solaris7-ship-1377-mini.zip) |
+| Behemoth CV | Unit designer: serack. | [AeroTech size, 14 parts for an official Behemoth 48 mm from nose to tail](stl/solaris7-ship-1376-mini.zip) |
+| Behemoth CV II | Unit designer: serack. | [AeroTech size, 15 parts for an official Behemoth 48 mm from nose to tail](stl/solaris7-ship-1379-mini.zip) |
+| Behemoth CV III | Unit designer: serack. | [AeroTech size, 16 parts for an official Behemoth 48 mm from nose to tail](stl/solaris7-ship-1378-mini.zip) |
+| Behemotha CVIII | Unit designer: serack. | [AeroTech size, 23 parts for an official Behemoth 48 mm from nose to tail](stl/solaris7-ship-1380-mini.zip) |
 | Bismark II Battleship | Unit designer: Anthony. | [Mini, 23 mm tall](stl/solaris7-ship-86-mini.zip)<br>[Display, 82 mm tall](stl/solaris7-ship-86-display.zip) |
 | Bright Star | Unit designer: Nuts and Bolts catalog. | [Mini, 20 mm tall](stl/solaris7-bay-nb-bright-star-mini.zip)<br>[Display, 69 mm tall](stl/solaris7-bay-nb-bright-star-display.zip) |
 | Carivima CRV-1CR | Unit designer: LoneWolf. | [Mini, 22 mm tall](stl/solaris7-bay-carivima-crv-1cr-mini.zip)<br>[Display, 78 mm tall](stl/solaris7-bay-carivima-crv-1cr-display.zip) |
@@ -1569,6 +1569,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Chimera Class (Cruiser) | Unit designer: Knightmare. | [Mini, 22 mm tall](stl/solaris7-ship-70-mini.zip)<br>[Display, 76 mm tall](stl/solaris7-ship-70-display.zip) |
 | Claimh Solais | Unit designer: User O.M. | [Mini, 21 mm tall](stl/solaris7-ship-51-mini.zip)<br>[Display, 74 mm tall](stl/solaris7-ship-51-display.zip) |
 | concatenation Mech carrier | Unit designer: Ajac. | [AeroTech size, 20 mm tall](stl/solaris7-ship-36-mini.zip)<br>[BattleMech size, 351 mm at its longest, in 4 parts](stl/solaris7-ship-36-battlemech.zip) |
+| Confederate SKDS | Unit designer: User K.K. | [AeroTech size, 8 parts for an official Confederate 18 mm from nose to tail](stl/solaris7-ship-526-mini.zip)<br>[BattleMech size, 8 parts for an official Confederate 114 mm from nose to tail](stl/solaris7-ship-526-battlemech.zip) |
 | Constellation Medium Carrier | Unit designer: Anthony. | [Mini, 22 mm tall](stl/solaris7-ship-54-mini.zip)<br>[Display, 76 mm tall](stl/solaris7-ship-54-display.zip) |
 | Corianon COR-1 | Unit designer: LoneWolf. | [Mini, 19 mm tall](stl/solaris7-bay-corianon-cor-1-mini.zip)<br>[Display, 68 mm tall](stl/solaris7-bay-corianon-cor-1-display.zip) |
 | Crimson Gate (Jump Point Defence Station) | Unit designer: unknown. | [Mini, 24 mm tall](stl/gaussbear-crimson-gate-mini.zip)<br>[Display, 84 mm tall](stl/gaussbear-crimson-gate-display.zip) |
@@ -1602,8 +1603,8 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Kogge | Unit designer: icehellion. | [Mini, 22 mm tall](stl/solaris7-bay-kogge-mini.zip)<br>[Display, 76 mm tall](stl/solaris7-bay-kogge-display.zip) |
 | Kortenaer monitor | Unit designer: Ajac. | [Mini, 20 mm tall](stl/solaris7-ship-103-mini.zip)<br>[Display, 71 mm tall](stl/solaris7-ship-103-display.zip) |
 | Langston | Unit designer: Ajac. | [Mini, 21 mm tall](stl/solaris7-ship-166-mini.zip)<br>[Display, 74 mm tall](stl/solaris7-ship-166-display.zip) |
-| Leopard SKDS Assault | Unit designer: User K.K. | [AeroTech size, 10 parts for an official Leopard 22 mm long](stl/solaris7-ship-533-mini.zip)<br>[BattleMech size, 10 parts for an official Leopard 232 mm long](stl/solaris7-ship-533-battlemech.zip) |
-| Leopard-SKDS VISM | Unit designer: User K.K. | [AeroTech size, 9 parts for an official Leopard 22 mm long](stl/solaris7-ship-534-mini.zip)<br>[BattleMech size, 9 parts for an official Leopard 232 mm long](stl/solaris7-ship-534-battlemech.zip) |
+| Leopard SKDS Assault | Unit designer: User K.K. | [AeroTech size, 10 parts for an official Leopard 22 mm from nose to tail](stl/solaris7-ship-533-mini.zip)<br>[BattleMech size, 10 parts for an official Leopard 232 mm from nose to tail](stl/solaris7-ship-533-battlemech.zip) |
+| Leopard-SKDS VISM | Unit designer: User K.K. | [AeroTech size, 9 parts for an official Leopard 22 mm from nose to tail](stl/solaris7-ship-534-mini.zip)<br>[BattleMech size, 9 parts for an official Leopard 232 mm from nose to tail](stl/solaris7-ship-534-battlemech.zip) |
 | Leyte Gulf Battlecruiser | Unit designer: Anthony. | [Mini, 23 mm tall](stl/solaris7-ship-48-mini.zip)<br>[Display, 80 mm tall](stl/solaris7-ship-48-display.zip) |
 | Libertad class Corvette Block II | Unit designer: serack. | [Mini, 22 mm tall](stl/solaris7-ship-1293-mini.zip)<br>[Display, 79 mm tall](stl/solaris7-ship-1293-display.zip) |
 | Lion Rampant SKDS | Unit designer: User K.K. | [AeroTech size, 31 mm tall](stl/solaris7-ship-531-mini.zip)<br>[BattleMech size, 349 mm at its longest, in 8 parts](stl/solaris7-ship-531-battlemech.zip) |
@@ -1612,6 +1613,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Lutjens Destroyer | Unit designer: Ajac. | [Mini, 22 mm tall](stl/solaris7-ship-202-mini.zip)<br>[Display, 77 mm tall](stl/solaris7-ship-202-display.zip) |
 | Magistrate Class "Pocket WarShip" | Unit designer: Knightmare. | [AeroTech size, 30 mm tall](stl/solaris7-ship-1340-mini.zip)<br>[BattleMech size, 357 mm at its longest, in 8 parts](stl/solaris7-ship-1340-battlemech.zip) |
 | Maine Battleship | Unit designer: Ajac. | [Mini, 22 mm tall](stl/solaris7-ship-310-mini.zip)<br>[Display, 78 mm tall](stl/solaris7-ship-310-display.zip) |
+| Mammoth SCTV | Unit designer: .Dragon. | [AeroTech size, 29 parts for an official Mammoth 45 mm from nose to tail](stl/solaris7-bay-nb-mammoth-sctv-mini.zip)<br>[BattleMech size, 29 parts for an official Mammoth 599 mm from nose to tail](stl/solaris7-bay-nb-mammoth-sctv-battlemech.zip) |
 | Mandrake Class Light Cruiser | Unit designer: Kit. | [Mini, 21 mm tall](stl/solaris7-ship-873-mini.zip)<br>[Display, 75 mm tall](stl/solaris7-ship-873-display.zip) |
 | Matador (Assault DropShip) | Unit designer: unknown. | [AeroTech size, 19 mm tall](stl/gaussbear-matador-mini.zip)<br>[BattleMech size, 233 mm at its longest, in 2 parts](stl/gaussbear-matador-battlemech.zip) |
 | Melissa Steiner-Davion | Unit designer: Skystriker. | [Mini, 22 mm tall](stl/solaris7-ship-991-mini.zip)<br>[Display, 79 mm tall](stl/solaris7-ship-991-display.zip) |
@@ -1622,6 +1624,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Northampton Observation Ship | Unit designer: Warhawk. | [Mini, 21 mm tall](stl/solaris7-ship-684-mini.zip)<br>[Display, 73 mm tall](stl/solaris7-ship-684-display.zip) |
 | Onigumi (Assault DropShip) | Unit designer: ketsuen_ryu. | [AeroTech size, 19 mm tall](stl/dragons-teeth-onigumi-mini.zip)<br>[BattleMech size, 395 mm at its longest, in 4 parts](stl/dragons-teeth-onigumi-battlemech.zip) |
 | Outpost Arcturus-1 | Unit designer: Nova Captain Daniel. | [AeroTech size, 31 mm tall](stl/solaris7-ship-1114-mini.zip)<br>[BattleMech size, 341 mm at its longest, in 8 parts](stl/solaris7-ship-1114-battlemech.zip) |
+| Overlord C-2 SKDS | Unit designer: User K.K. | [AeroTech size, 13 parts for an official Overlord-C 33 mm from nose to tail](stl/solaris7-ship-530-mini.zip)<br>[BattleMech size, 13 parts for an official Overlord-C 488 mm from nose to tail](stl/solaris7-ship-530-battlemech.zip) |
 | Pachyderm (JumpShip) | Unit designer: unknown. | [Mini, 19 mm tall](stl/gaussbear-pachyderm-mini.zip)<br>[Display, 68 mm tall](stl/gaussbear-pachyderm-display.zip) |
 | Panther CV Carrier | Unit designer: Ajac. | [AeroTech size, 19 mm tall](stl/solaris7-ship-20-mini.zip)<br>[BattleMech size, 330 mm at its longest, in 4 parts](stl/solaris7-ship-20-battlemech.zip) |
 | Pearl Harbor QT | Unit designer: serack. | [Mini, 21 mm tall](stl/solaris7-ship-1350-mini.zip)<br>[Display, 75 mm tall](stl/solaris7-ship-1350-display.zip) |
