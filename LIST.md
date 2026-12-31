@@ -1597,6 +1597,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Kogge | Unit designer: icehellion. | [Mini, 22 mm tall](stl/solaris7-bay-kogge-mini.zip)<br>[Display, 76 mm tall](stl/solaris7-bay-kogge-display.zip) |
 | Kortenaer monitor | Unit designer: Ajac. | [Mini, 20 mm tall](stl/solaris7-ship-103-mini.zip)<br>[Display, 71 mm tall](stl/solaris7-ship-103-display.zip) |
 | Langston | Unit designer: Ajac. | [Mini, 21 mm tall](stl/solaris7-ship-166-mini.zip)<br>[Display, 74 mm tall](stl/solaris7-ship-166-display.zip) |
+| Leopard SKDS Assault | Unit designer: User K.K. | [AeroTech size, 10 parts for an official Leopard 22 mm long](stl/solaris7-ship-533-mini.zip)<br>[BattleMech size, 10 parts for an official Leopard 232 mm long](stl/solaris7-ship-533-battlemech.zip) |
 | Leyte Gulf Battlecruiser | Unit designer: Anthony. | [Mini, 23 mm tall](stl/solaris7-ship-48-mini.zip)<br>[Display, 80 mm tall](stl/solaris7-ship-48-display.zip) |
 | Libertad class Corvette Block II | Unit designer: serack. | [Mini, 22 mm tall](stl/solaris7-ship-1293-mini.zip)<br>[Display, 79 mm tall](stl/solaris7-ship-1293-display.zip) |
 | Lion Rampant SKDS | Unit designer: User K.K. | [AeroTech size, 31 mm tall](stl/solaris7-ship-531-mini.zip)<br>[BattleMech size, 349 mm at its longest, in 8 parts](stl/solaris7-ship-531-battlemech.zip) |
@@ -1613,6 +1614,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Navarone | Unit designer: Halvagor. | [Mini, 24 mm tall](stl/solaris7-ship-1155-mini.zip)<br>[Display, 84 mm tall](stl/solaris7-ship-1155-display.zip) |
 | Night Wing II Survelliance | Unit designer: Ajac. | [Mini, 21 mm tall](stl/solaris7-ship-177-mini.zip)<br>[Display, 74 mm tall](stl/solaris7-ship-177-display.zip) |
 | Northampton Observation Ship | Unit designer: Warhawk. | [Mini, 21 mm tall](stl/solaris7-ship-684-mini.zip)<br>[Display, 73 mm tall](stl/solaris7-ship-684-display.zip) |
+| Onigumi (Assault DropShip) | Unit designer: ketsuen_ryu. | [AeroTech size, 19 mm tall](stl/dragons-teeth-onigumi-mini.zip)<br>[BattleMech size, 395 mm at its longest, in 4 parts](stl/dragons-teeth-onigumi-battlemech.zip) |
 | Outpost Arcturus-1 | Unit designer: Nova Captain Daniel. | [AeroTech size, 31 mm tall](stl/solaris7-ship-1114-mini.zip)<br>[BattleMech size, 341 mm at its longest, in 8 parts](stl/solaris7-ship-1114-battlemech.zip) |
 | Pachyderm (JumpShip) | Unit designer: unknown. | [Mini, 19 mm tall](stl/gaussbear-pachyderm-mini.zip)<br>[Display, 68 mm tall](stl/gaussbear-pachyderm-display.zip) |
 | Panther CV Carrier | Unit designer: Ajac. | [AeroTech size, 19 mm tall](stl/solaris7-ship-20-mini.zip)<br>[BattleMech size, 330 mm at its longest, in 4 parts](stl/solaris7-ship-20-battlemech.zip) |
@@ -1620,6 +1622,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Pegasus DE | Unit designer: master arminas. | [Mini, 21 mm tall](stl/solaris7-ship-1414-mini.zip)<br>[Display, 73 mm tall](stl/solaris7-ship-1414-display.zip) |
 | Piasa Class DropShip | Unit designer: truegrit. | [AeroTech size, 19 mm tall](stl/solaris7-ship-640-mini.zip)<br>[BattleMech size, 374 mm at its longest, in 4 parts](stl/solaris7-ship-640-battlemech.zip) |
 | Pointless PTL-01A | Unit designer: Kelgarian Raptor. | [AeroTech size, 27 mm tall](stl/solaris7-ship-945-mini.zip)<br>[BattleMech size, 131 mm at its longest, in 1 part](stl/solaris7-ship-945-battlemech.zip) |
+| Predator (Pursuit DropShip) | Unit designer: ketsuen_ryu. | [AeroTech size, 20 mm tall](stl/dragons-teeth-predator-mini.zip)<br>[BattleMech size, 306 mm at its longest, in 4 parts](stl/dragons-teeth-predator-battlemech.zip) |
 | Predator assault | Unit designer: Ajac. | [AeroTech size, 19 mm tall](stl/solaris7-ship-21-mini.zip)<br>[BattleMech size, 401 mm at its longest, in 4 parts](stl/solaris7-ship-21-battlemech.zip) |
 | Quantrell Class | Unit designer: Undertaker. | [AeroTech size, 27 mm tall](stl/solaris7-ship-464-mini.zip)<br>[BattleMech size, 295 mm at its longest, in 8 parts](stl/solaris7-ship-464-battlemech.zip) |
 | Raiko (Assault Ship) | Unit designer: Warhawk. | [AeroTech size, 28 mm tall](stl/solaris7-ship-799-mini.zip)<br>[BattleMech size, 333 mm at its longest, in 8 parts](stl/solaris7-ship-799-battlemech.zip) |
