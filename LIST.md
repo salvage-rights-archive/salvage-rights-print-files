@@ -1646,6 +1646,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Taylor Frigate | Unit designer: Ajac. | [Mini, 22 mm tall](stl/solaris7-ship-46-mini.zip)<br>[Display, 76 mm tall](stl/solaris7-ship-46-display.zip) |
 | Tikonov (Infantry Transport) | Unit designer: unknown. | [Mini, 22 mm tall](stl/gaussbear-tikonov-mini.zip)<br>[Display, 77 mm tall](stl/gaussbear-tikonov-display.zip) |
 | Tirpitz class Battleship | Unit designer: serack. | [Mini, 22 mm tall](stl/solaris7-ship-1319-mini.zip)<br>[Display, 79 mm tall](stl/solaris7-ship-1319-display.zip) |
+| Triumph C SKDS | Unit designer: User K.K. | [AeroTech size, 13 parts for an official Triumph 39 mm from nose to tail](stl/solaris7-ship-529-mini.zip)<br>[BattleMech size, 13 parts for an official Triumph 453 mm from nose to tail](stl/solaris7-ship-529-battlemech.zip) |
 | Trojan Class | Unit designer: Kit. | [AeroTech size, 32 mm tall](stl/solaris7-ship-885-mini.zip)<br>[BattleMech size, 400 mm at its longest, in 8 parts](stl/solaris7-ship-885-battlemech.zip) |
 | Turkina's Nest (Fleet Replenishment Ship) | Unit designer: unknown. | [Mini, 21 mm tall](stl/gaussbear-turkinas-nest-mini.zip)<br>[Display, 75 mm tall](stl/gaussbear-turkinas-nest-display.zip) |
 | Valiant I | Unit designer: Nuts and Bolts catalog. | [Mini, 21 mm tall](stl/solaris7-bay-nb-valiant-i-mini.zip)<br>[Display, 75 mm tall](stl/solaris7-bay-nb-valiant-i-display.zip) |
