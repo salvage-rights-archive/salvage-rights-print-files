@@ -1627,6 +1627,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Richelieu | Unit designer: Knightmare. | [Mini, 22 mm tall](stl/solaris7-bay-richelieu-mini.zip)<br>[Display, 76 mm tall](stl/solaris7-bay-richelieu-display.zip) |
 | Scorpion TroopShip | Unit designer: master arminas. | [AeroTech size, 32 mm tall](stl/solaris7-ship-1168-mini.zip)<br>[BattleMech size, 324 mm at its longest, in 8 parts](stl/solaris7-ship-1168-battlemech.zip) |
 | Skyscreamer | Unit designer: .Dragon. | [Mini, 23 mm tall](stl/solaris7-bay-nb-skyscreamer-mini.zip)<br>[Display, 82 mm tall](stl/solaris7-bay-nb-skyscreamer-display.zip) |
+| Space Ball One | Unit designer: Konehead677. | [Mini, 14 mm tall](stl/solaris7-ship-1166-mini.zip)<br>[Display, 50 mm tall](stl/solaris7-ship-1166-display.zip) |
 | Speedy Boi | Unit designer: Prince. | [Mini, 21 mm tall](stl/solaris7-bay-speedy-boi-mini.zip)<br>[Display, 75 mm tall](stl/solaris7-bay-speedy-boi-display.zip) |
 | Swift SKDS | Unit designer: User K.K. | [AeroTech size, 19 mm tall](stl/solaris7-ship-532-mini.zip)<br>[BattleMech size, 247 mm at its longest, in 2 parts](stl/solaris7-ship-532-battlemech.zip) |
 | Taskmaster TM-A3 | Unit designer: Modok. | [Mini, 20 mm tall](stl/solaris7-ship-74-mini.zip)<br>[Display, 70 mm tall](stl/solaris7-ship-74-display.zip) |
