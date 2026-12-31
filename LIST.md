@@ -1555,6 +1555,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Arsenal | Unit designer: Malakar. | [Mini, 22 mm tall](stl/solaris7-bay-article-arsenal-mini.zip)<br>[Display, 78 mm tall](stl/solaris7-bay-article-arsenal-display.zip) |
 | Aviary class Shipyard | Unit designer: User S.D. | [Mini, 24 mm tall](stl/solaris7-ship-803-mini.zip)<br>[Display, 84 mm tall](stl/solaris7-ship-803-display.zip) |
 | Baby Escort Carrier | Unit designer: Ajac. | [Mini, 20 mm tall](stl/solaris7-ship-37-mini.zip)<br>[Display, 71 mm tall](stl/solaris7-ship-37-display.zip) |
+| Behemoth CV | Unit designer: serack. | [AeroTech size, 14 parts for an official Behemoth 32 mm long](stl/solaris7-ship-1376-mini.zip) |
 | Bismark II Battleship | Unit designer: Anthony. | [Mini, 23 mm tall](stl/solaris7-ship-86-mini.zip)<br>[Display, 82 mm tall](stl/solaris7-ship-86-display.zip) |
 | Bright Star | Unit designer: Nuts and Bolts catalog. | [Mini, 20 mm tall](stl/solaris7-bay-nb-bright-star-mini.zip)<br>[Display, 69 mm tall](stl/solaris7-bay-nb-bright-star-display.zip) |
 | Carivima CRV-1CR | Unit designer: LoneWolf. | [Mini, 22 mm tall](stl/solaris7-bay-carivima-crv-1cr-mini.zip)<br>[Display, 78 mm tall](stl/solaris7-bay-carivima-crv-1cr-display.zip) |
