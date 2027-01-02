@@ -19,12 +19,19 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Aggressor AGG-O-F | Unit designer: Stormwind. | [Mini, 27 mm tall](stl/solaris7-16355-mini.zip)<br>[Display, 96 mm tall](stl/solaris7-16355-display.zip) |
 | Ahadith AH-1MUS | Unit designer: unknown. | [Mini, 24 mm tall](stl/terrapost-ah-1mus-mini.zip)<br>[Display, 84 mm tall](stl/terrapost-ah-1mus-display.zip) |
 | Airmaster AMT-2R | Unit designer: MT.fuji. | [Mini, 30 mm tall](stl/bcg3025-airmaster-amt-2r-mini.zip)<br>[Display, 107 mm tall](stl/bcg3025-airmaster-amt-2r-display.zip) |
+| Akuma IIC | Unit designer: JadeWolf. | [Mini, 6 parts for an official Akuma 62 mm tall](stl/solaris7-14629-mini.zip) |
+| Albatross ALB-4T | Unit designer: unknown. | [Mini, 4 parts for an official Albatross 60 mm tall](stl/mechquarterly-alb-4t-mini.zip) |
 | Ame AME-1A | Unit designer: Einherjar. | [Mini, 24 mm tall](stl/solaris7-18806-mini.zip)<br>[Display, 84 mm tall](stl/solaris7-18806-display.zip) |
 | Andraus (Havoc) | Unit designer: Ernie Feliciano. | [Mini, 21 mm tall](stl/dragonshobbies-andraus-havoc-mini.zip)<br>[Display, 73 mm tall](stl/dragonshobbies-andraus-havoc-display.zip) |
 | Angel Flash Type-1 AFL-1 | Unit designer: Boomer. | [Mini, 28 mm tall](stl/bcg3025-angel-flash-type-1-afl-1-mini.zip)<br>[Display, 98 mm tall](stl/bcg3025-angel-flash-type-1-afl-1-display.zip) |
 | Angel Flash Type-2 AFL-2 | Unit designer: Boomer. | [Mini, 30 mm tall](stl/bcg3025-angel-flash-type-2-afl-2-mini.zip)<br>[Display, 106 mm tall](stl/bcg3025-angel-flash-type-2-afl-2-display.zip) |
 | Angel Whisper EX Edition AWS-9EX | Unit designer: Boomer. | [Mini, 27 mm tall](stl/bcg3025-angel-whisper-ex-edition-aws-9ex-mini.zip)<br>[Display, 94 mm tall](stl/bcg3025-angel-whisper-ex-edition-aws-9ex-display.zip) |
 | Angry Panda (Red Panda) | Unit designer: Dave Wright. | [Mini, 23 mm tall](stl/dragonshobbies-angry-panda-red-panda-mini.zip)<br>[Display, 82 mm tall](stl/dragonshobbies-angry-panda-red-panda-display.zip) |
+| Annihilator ANH-1B | Unit designer: rhgunguy. | [Mini, 10 parts for an official Annihilator 58 mm tall](stl/solaris7-9138-mini.zip) |
+| Annihilator ANH-3A1 | Unit designer: unknown. | [Mini, 5 parts for an official Annihilator 58 mm tall](stl/mechquarterly-anh-3a1-mini.zip) |
+| Annihilator ANH-3NAR | Unit designer: Narcoman. | [Mini, 9 parts for an official Annihilator 58 mm tall](stl/solaris7-11152-mini.zip) |
+| Annihilator ANH-4P | Unit designer: Luxan. | [Mini, 8 parts for an official Annihilator 58 mm tall](stl/solaris7-9861-mini.zip) |
+| Annihilator C3 | Unit designer: Feor. | [Mini, 5 parts for an official Annihilator 58 mm tall](stl/solaris7-13702-mini.zip) |
 | Ant ANT-1 | Unit designer: unknown. | [Mini, 21 mm tall](stl/solaris7-file-ant6447-mini.zip)<br>[Display, 73 mm tall](stl/solaris7-file-ant6447-display.zip) |
 | Anti-Back ABK-4G | Unit designer: Hajime. | [Mini, 29 mm tall](stl/bcg3025-anti-back-abk-4g-mini.zip)<br>[Display, 102 mm tall](stl/bcg3025-anti-back-abk-4g-display.zip) |
 | Antipode NTP-N2 | Unit designer: Snow Cheetah. | [Mini, 45 mm tall](stl/antipode-mini.zip)<br>[Display, 161 mm tall](stl/antipode-display.zip) |
@@ -35,9 +42,19 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Apocolypse Configuration A | Unit designer: boomboom517. | [Mini, 27 mm tall](stl/solaris7-18797-configuration-a-mini.zip)<br>[Display, 94 mm tall](stl/solaris7-18797-configuration-a-display.zip) |
 | Apocolypse Configuration D | Unit designer: boomboom517. | [Mini, 25 mm tall](stl/solaris7-18797-configuration-d-mini.zip)<br>[Display, 89 mm tall](stl/solaris7-18797-configuration-d-display.zip) |
 | Apocolypse Configuration E | Unit designer: boomboom517. | [Mini, 26 mm tall](stl/solaris7-18797-configuration-e-mini.zip)<br>[Display, 92 mm tall](stl/solaris7-18797-configuration-e-display.zip) |
+| Apollo APL-1AM | Unit designer: Tigershark. | [Mini, 4 parts for an official Apollo 49 mm tall](stl/solaris7-7908-mini.zip) |
+| Apollo APL-3WB | Unit designer: Snowjeepney. | [Mini, 6 parts for an official Apollo 49 mm tall](stl/solaris7-bay-apollo-apl-3wb-mini.zip) |
 | Aracnid TRNTLA-1GE | Unit designer: Cowboy. | [Mini, 24 mm tall](stl/solaris7-9011-mini.zip)<br>[Display, 84 mm tall](stl/solaris7-9011-display.zip) |
 | Arbecile Mk 1 | Unit designer: unknown. | [Mini, 24 mm tall](stl/solaris7-file-pirahna6556-mini.zip)<br>[Display, 84 mm tall](stl/solaris7-file-pirahna6556-display.zip) |
 | ArcAngel 777 | Unit designer: David O'Conner. | [Mini, 28 mm tall](stl/dragonshobbies-arcangel-777-mini.zip)<br>[Display, 97 mm tall](stl/dragonshobbies-arcangel-777-display.zip) |
+| Archer (c) | Unit designer: unknown. | [Mini, 6 parts for an official Archer 58 mm tall](stl/fw-archer-c-mini.zip) |
+| Archer A-3 | Unit designer: TechWarrior. | [Mini, 5 parts for an official Archer 58 mm tall](stl/solaris7-8796-mini.zip) |
+| Archer ARC-2F | Unit designer: Darkone2. | [Mini, 2 parts for an official Archer 58 mm tall](stl/solaris7-1970-mini.zip) |
+| Archer ARC-2J | Unit designer: unknown. | [Mini, 4 parts for an official Archer 58 mm tall](stl/mechquarterly-arc-2j-mini.zip) |
+| Archer ARC-2R M | Unit designer: RJF_Puma. | [Mini, 5 parts for an official Archer 58 mm tall](stl/btbooks-arc-2r-m-mini.zip) |
+| Archer ARC-2RG Gorynich | Unit designer: acefalcon. | [Mini, 11 parts for an official Archer 56 mm tall](stl/btbooks-arc-2rg-mini.zip) |
+| Archer ARC-LTAC | Unit designer: Daryk. | [Mini, 5 parts for an official Archer 56 mm tall](stl/forum-arc-ltac-mini.zip) |
+| Archer ARC-TAC | Unit designer: Daryk. | [Mini, 4 parts for an official Archer 56 mm tall](stl/forum-arc-tac-mini.zip) |
 | Archibald ART-1A | Unit designer: M-Suzuki. | [Mini, 29 mm tall](stl/bcg3025-archibald-art-1a-mini.zip)<br>[Display, 104 mm tall](stl/bcg3025-archibald-art-1a-display.zip) |
 | Archimedes Fire Support Trainer | Unit designer: ketsuen ryu. | [Mini, 23 mm tall](stl/solaris7-4384-fire-support-trainer-mini.zip)<br>[Display, 80 mm tall](stl/solaris7-4384-fire-support-trainer-display.zip) |
 | Archimedes Indirect Fire Trainer | Unit designer: ketsuen ryu. | [Mini, 20 mm tall](stl/solaris7-4384-indirect-fire-trainer-mini.zip)<br>[Display, 70 mm tall](stl/solaris7-4384-indirect-fire-trainer-display.zip) |
@@ -1469,6 +1486,8 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Unit | Credit | Files |
 | --- | --- | --- |
 | Abrams M1A10 | Unit designer: Anthony. | [Mini, 18 mm tall](stl/solaris7-vehicle-109-mini.zip)<br>[Display, 64 mm tall](stl/solaris7-vehicle-109-display.zip) |
+| AC/2 Carrier 2830 | Unit designer: James Shirley. | [Mini, 1 part for an official AC/2 Carrier 35 mm long](stl/clan2830-ac-2-carrier-mini.zip) |
+| Alacorn Heavy Tank 2830 | Unit designer: James Shirley. | [Mini, 3 parts for an official Alacorn 45 mm long](stl/clan2830-alacorn-heavy-tank-mini.zip) |
 | Alexander WCT-39 | Unit designer: Enigma. | [Mini, 19 mm tall](stl/solaris7-vehicle-543-mini.zip)<br>[Display, 68 mm tall](stl/solaris7-vehicle-543-display.zip) |
 | Alligator III | Unit designer: Lockwood. | [Mini, 19 mm tall](stl/bcg3025-alligator-iii-mini.zip)<br>[Display, 65 mm tall](stl/bcg3025-alligator-iii-display.zip) |
 | AMX-30 | Unit designer: Tigershark. | [Mini, 17 mm tall](stl/solaris7-vehicle-1414-mini.zip)<br>[Display, 60 mm tall](stl/solaris7-vehicle-1414-display.zip) |
@@ -1490,6 +1509,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Barbaros Assault Tank | Unit designer: MT.fuji. | [Mini, 14 mm tall](stl/bcg3025-barbaros-assault-tank-mini.zip)<br>[Display, 48 mm tall](stl/bcg3025-barbaros-assault-tank-display.zip) |
 | Barbican BRB-1 | Unit designer: Salvage Rights Archive Team. | [Mini, 27 mm tall](stl/barbican-mini.zip)<br>[Display, 96 mm tall](stl/barbican-display.zip) |
 | Basilisk Fast Combat Vehicle | Unit designer: M-Suzuki. | [Mini, 13 mm tall](stl/bcg3025-basilisk-fast-combat-vehicle-mini.zip)<br>[Display, 43 mm tall](stl/bcg3025-basilisk-fast-combat-vehicle-display.zip) |
+| Beagle 2830 | Unit designer: James Shirley. | [Mini, 1 part for an official Beagle 30 mm long](stl/clan2830-beagle-mini.zip) |
 | Behemoth II Assault Tank | Unit designer: Anthony. | [Mini, 25 mm tall](stl/solaris7-vehicle-186-mini.zip)<br>[Display, 88 mm tall](stl/solaris7-vehicle-186-display.zip) |
 | Bellona Scout VTOL Standard | Unit designer: BobCat. | [Mini, 18 mm tall](stl/solaris7-vehicle-512-mini.zip)<br>[Display, 63 mm tall](stl/solaris7-vehicle-512-display.zip) |
 | Bersendorf Medium Tank | Unit designer: M-Suzuki. | [Mini, 20 mm tall](stl/bcg3025-bersendorf-medium-tank-mini.zip)<br>[Display, 70 mm tall](stl/bcg3025-bersendorf-medium-tank-display.zip) |
@@ -1499,21 +1519,29 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Bluelight Fast Combat Vehicle | Unit designer: MT.fuji. | [Mini, 11 mm tall](stl/bcg3025-bluelight-fast-combat-vehicle-mini.zip)<br>[Display, 39 mm tall](stl/bcg3025-bluelight-fast-combat-vehicle-display.zip) |
 | Brantel Support Tank | Unit designer: M-Suzuki. | [Mini, 19 mm tall](stl/bcg3025-brantel-support-tank-mini.zip)<br>[Display, 67 mm tall](stl/bcg3025-brantel-support-tank-display.zip) |
 | Bull BU-2B | Unit designer: Stormwind. | [Mini, 18 mm tall](stl/solaris7-vehicle-2188-mini.zip)<br>[Display, 65 mm tall](stl/solaris7-vehicle-2188-display.zip) |
+| Bulldog 2830 | Unit designer: James Shirley. | [Mini, 2 parts for an official Bulldog 38 mm long](stl/clan2830-bulldog-mini.zip) |
+| Burke 2830 | Unit designer: James Shirley. | [Mini, 7 parts for an official Burke 41 mm long](stl/clan2830-burke-mini.zip) |
 | Bushmaster MFV-I2 | Unit designer: David Kennerly. | [Mini, 24 mm tall](stl/bushmaster-mini.zip)<br>[Display, 85 mm tall](stl/bushmaster-display.zip) |
 | Buzz Saw AC Carrier | Unit designer: J. B. | [Mini, 19 mm tall](stl/fw-buzz-saw-mini.zip)<br>[Display, 66 mm tall](stl/fw-buzz-saw-display.zip) |
 | Buzzer LSV-5A | Unit designer: .Dragon. | [Mini, 16 mm tall](stl/solaris7-vehicle-844-lsv-5a-mini.zip)<br>[Display, 55 mm tall](stl/solaris7-vehicle-844-lsv-5a-display.zip) |
 | Carrion Medium Tank | Unit designer: MT.fuji. | [Mini, 19 mm tall](stl/bcg3025-carrion-medium-tank-mini.zip)<br>[Display, 65 mm tall](stl/bcg3025-carrion-medium-tank-display.zip) |
 | Carrion Medium Tank 3050 | Unit designer: MT.fuji. | [Mini, 19 mm tall](stl/bcg3025-carrion-medium-tank-3050-mini.zip)<br>[Display, 65 mm tall](stl/bcg3025-carrion-medium-tank-3050-display.zip) |
+| Chaparral 2830 | Unit designer: James Shirley. | [Mini, 1 part for an official Chaparral 36 mm long](stl/clan2830-chaparral-mini.zip) |
+| Chaparral V1 | Unit designer: TechWarrior. | [Mini, 1 part for an official Chaparral 38 mm long](stl/solaris7-vehicle-1332-mini.zip) |
 | Chemical Laser Carrier Large | Unit designer: Маленький Скорпион (Little Scorpion). | [Mini, 17 mm tall](stl/btbooks-chlc-mini.zip)<br>[Display, 58 mm tall](stl/btbooks-chlc-display.zip) |
 | Cherry Blossom Assault Tank | Unit designer: Planaria. | [Mini, 14 mm tall](stl/bcg3025-cherry-blossom-assault-tank-mini.zip)<br>[Display, 47 mm tall](stl/bcg3025-cherry-blossom-assault-tank-display.zip) |
 | Chevalier Escroc | Unit designer: Undertaker. | [Mini, 17 mm tall](stl/solaris7-vehicle-516-mini.zip)<br>[Display, 58 mm tall](stl/solaris7-vehicle-516-display.zip) |
 | Cloud Fast Support Vehicle | Unit designer: MT.fuji. | [Mini, 13 mm tall](stl/bcg3025-cloud-fast-support-vehicle-mini.zip)<br>[Display, 46 mm tall](stl/bcg3025-cloud-fast-support-vehicle-display.zip) |
+| Condor 2830 | Unit designer: James Shirley. | [Mini, 2 parts for an official Condor 35 mm long](stl/clan2830-condor-mini.zip) |
 | Coolant Truck 2830 | Unit designer: James Shirley. | [Mini, 16 mm tall](stl/clan2830-coolant-truck-mini.zip)<br>[Display, 54 mm tall](stl/clan2830-coolant-truck-display.zip) |
 | Cumberland II Assault Tank | Unit designer: Nuts and Bolts catalog. | [Mini, 22 mm tall](stl/solaris7-bay-nb-cumberland-ii-assault-tank-mini.zip)<br>[Display, 75 mm tall](stl/solaris7-bay-nb-cumberland-ii-assault-tank-display.zip) |
+| Cyrano 2830 | Unit designer: James Shirley. | [Mini, 5 parts for an official Cyrano 29 mm long](stl/clan2830-cyrano-mini.zip) |
 | D-Wagon DWV-1 | Unit designer: Verian. | [Mini, 15 mm tall](stl/solaris7-vehicle-80-mini.zip)<br>[Display, 51 mm tall](stl/solaris7-vehicle-80-display.zip) |
 | Dagger DG-37 | Unit designer: Molossian Dog. | [Mini, 18 mm tall](stl/solaris7-vehicle-1411-mini.zip)<br>[Display, 62 mm tall](stl/solaris7-vehicle-1411-display.zip) |
 | Dagger DG-79 | Unit designer: Molossian Dog. | [Mini, 18 mm tall](stl/solaris7-vehicle-1412-mini.zip)<br>[Display, 62 mm tall](stl/solaris7-vehicle-1412-display.zip) |
 | Dagger Light Scout | Unit designer: Akula. | [Mini, 16 mm tall](stl/dagger-mini.zip)<br>[Display, 54 mm tall](stl/dagger-display.zip) |
+| Demolisher Mk II 2830 | Unit designer: James Shirley. | [Mini, 1 part for an official Demolisher 42 mm long](stl/clan2830-demolisher-mk-ii-mini.zip) |
+| Demon 2830 | Unit designer: James Shirley. | [Mini, 3 parts for an official Demon 38 mm long](stl/clan2830-demon-mini.zip) |
 | Destrier DST-1A | Unit designer: User S.W. | [Mini, 17 mm tall](stl/solaris7-vehicle-1870-mini.zip)<br>[Display, 59 mm tall](stl/solaris7-vehicle-1870-display.zip) |
 | Dieter AH-125 | Unit designer: unknown. | [Mini, 20 mm tall](stl/aber-dieter-ah-125-mini.zip)<br>[Display, 69 mm tall](stl/aber-dieter-ah-125-display.zip) |
 | Diopter RC | Unit designer: Thunder. | [Mini, 14 mm tall](stl/solaris7-vehicle-1869-mini.zip)<br>[Display, 47 mm tall](stl/solaris7-vehicle-1869-display.zip) |
@@ -1535,8 +1563,10 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Flamberge | Unit designer: User T.A.M. | [Mini, 11 mm tall](stl/solaris7-vehicle-520-mini.zip)<br>[Display, 38 mm tall](stl/solaris7-vehicle-520-display.zip) |
 | FlatBed MFB-25 | Unit designer: ciúin_faolchú. | [Mini, 14 mm tall](stl/solaris7-vehicle-278-mini.zip)<br>[Display, 48 mm tall](stl/solaris7-vehicle-278-display.zip) |
 | Freman Heavy Hover Tank | Unit designer: Samak. | [Mini, 15 mm tall](stl/solaris7-bay-nb-freman-heavy-hover-tank-mini.zip)<br>[Display, 53 mm tall](stl/solaris7-bay-nb-freman-heavy-hover-tank-display.zip) |
+| Fury 2830 | Unit designer: James Shirley. | [Mini, 2 parts for an official Fury 42 mm long](stl/clan2830-fury-mini.zip) |
 | Gabion GBN-2S | Unit designer: Salvage Rights Archive Team. | [Mini, 22 mm tall](stl/gabion-mini.zip)<br>[Display, 78 mm tall](stl/gabion-display.zip) |
 | Gabion GBN-2S: dug in, gun raised | Unit designer: Salvage Rights Archive Team. | [Mini, 28 mm tall](stl/gabiond-mini.zip)<br>[Display, 99 mm tall](stl/gabiond-display.zip) |
+| Gabriel 2830 | Unit designer: James Shirley. | [Mini, 1 part for an official Gabriel 18 mm long](stl/clan2830-gabriel-mini.zip) |
 | Gadfly | Unit designer: Undertaker. | [Mini, 18 mm tall](stl/solaris7-vehicle-509-mini.zip)<br>[Display, 62 mm tall](stl/solaris7-vehicle-509-display.zip) |
 | Gauss Howitzer | Unit designer: K. L. | [Mini, 20 mm tall](stl/fw-gauss-howitzer-mini.zip)<br>[Display, 70 mm tall](stl/fw-gauss-howitzer-display.zip) |
 | Gauss Platform | Unit designer: K. N. | [Mini, 21 mm tall](stl/fw-gauss-platform-mini.zip)<br>[Display, 74 mm tall](stl/fw-gauss-platform-display.zip) |
@@ -1573,11 +1603,13 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Infantry Support Weapons Carrier 2830 | Unit designer: James Shirley. | [Mini, 18 mm tall](stl/clan2830-infantry-support-weapons-carrier-mini.zip)<br>[Display, 62 mm tall](stl/clan2830-infantry-support-weapons-carrier-display.zip) |
 | Infantry Transport VTOL ITV | Unit designer: Stolen_Thunder. | [Mini, 18 mm tall](stl/solaris7-vehicle-1382-mini.zip)<br>[Display, 61 mm tall](stl/solaris7-vehicle-1382-display.zip) |
 | J-27A Ordnance Transport (Trailer) | Unit designer: Ice Hellion. | [Mini, 15 mm tall](stl/solaris7-vehicle-article-j-27a-trailer-mini.zip)<br>[Display, 52 mm tall](stl/solaris7-vehicle-article-j-27a-trailer-display.zip) |
+| J. Edgar 2830 | Unit designer: James Shirley. | [Mini, 1 part for an official J. Edgar 31 mm long](stl/clan2830-j-edgar-mini.zip) |
 | Jayhawk Attack Helicopter | Unit designer: Undertaker. | [Mini, 19 mm tall](stl/solaris7-vehicle-510-mini.zip)<br>[Display, 66 mm tall](stl/solaris7-vehicle-510-display.zip) |
 | Jericho MAMS | Unit designer: unknown. | [Mini, 18 mm tall](stl/fw-jericho-mini.zip)<br>[Display, 61 mm tall](stl/fw-jericho-display.zip) |
 | Jormungand CBV Mk 21 | Unit designer: Nuts and Bolts catalog. | [Mini, 19 mm tall](stl/solaris7-bay-nb-jormungand-cbv-mk-21-mini.zip)<br>[Display, 67 mm tall](stl/solaris7-bay-nb-jormungand-cbv-mk-21-display.zip) |
 | Kanga 2 2830 | Unit designer: James Shirley. | [Mini, 11 mm tall](stl/clan2830-kanga-2-mini.zip)<br>[Display, 39 mm tall](stl/clan2830-kanga-2-display.zip) |
 | Kanga SoW | Unit designer: User R.K. (2). | [Mini, 12 mm tall](stl/solaris7-vehicle-forum-kanga-sow-mini.zip)<br>[Display, 41 mm tall](stl/solaris7-vehicle-forum-kanga-sow-display.zip) |
+| Karnov UR Transport 2830 | Unit designer: James Shirley. | [Mini, 2 parts for an official Karnov UR Transport 45 mm long](stl/clan2830-karnov-ur-transport-mini.zip) |
 | Katzchen A | Unit designer: J. T. | [Mini, 18 mm tall](stl/fw-katzchen-a-mini.zip)<br>[Display, 64 mm tall](stl/fw-katzchen-a-display.zip) |
 | Katzchen B | Unit designer: J. T. | [Mini, 18 mm tall](stl/fw-katzchen-b-mini.zip)<br>[Display, 64 mm tall](stl/fw-katzchen-b-display.zip) |
 | Kelgeppeler Medium Tank | Unit designer: M-Suzuki. | [Mini, 17 mm tall](stl/bcg3025-kelgeppeler-medium-tank-mini.zip)<br>[Display, 60 mm tall](stl/bcg3025-kelgeppeler-medium-tank-display.zip) |
@@ -1605,13 +1637,19 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Lionheart OE | Unit designer: acefalcon. | [Mini, 18 mm tall](stl/btbooks-lionheart-e-mini.zip)<br>[Display, 61 mm tall](stl/btbooks-lionheart-e-display.zip) |
 | Lionheart OF | Unit designer: acefalcon. | [Mini, 18 mm tall](stl/btbooks-lionheart-f-mini.zip)<br>[Display, 61 mm tall](stl/btbooks-lionheart-f-display.zip) |
 | Lionheart OG | Unit designer: acefalcon. | [Mini, 18 mm tall](stl/btbooks-lionheart-g-mini.zip)<br>[Display, 61 mm tall](stl/btbooks-lionheart-g-display.zip) |
+| LRM Carrier 2830 | Unit designer: James Shirley. | [Mini, 2 parts for an official LRM Carrier 35 mm long](stl/clan2830-lrm-carrier-mini.zip) |
 | LRM Howitzer | Unit designer: K. L. | [Mini, 20 mm tall](stl/fw-lrm-howitzer-mini.zip)<br>[Display, 71 mm tall](stl/fw-lrm-howitzer-display.zip) |
 | Lunis LNS-1SW | Unit designer: Brian/Perrin42. | [Mini, 22 mm tall](stl/lunis-mini.zip)<br>[Display, 77 mm tall](stl/lunis-display.zip) |
+| Magi 2830 | Unit designer: James Shirley. | [Mini, 5 parts for an official Magi 33 mm long](stl/clan2830-magi-mini.zip) |
 | Main Battle Tank MBT | Unit designer: Stolen_Thunder. | [Mini, 17 mm tall](stl/solaris7-vehicle-1377-mini.zip)<br>[Display, 60 mm tall](stl/solaris7-vehicle-1377-display.zip) |
+| Manticore 2830 | Unit designer: James Shirley. | [Mini, 4 parts for an official Manticore 36 mm long](stl/clan2830-manticore-mini.zip) |
+| Marksman 2830 | Unit designer: James Shirley. | [Mini, 3 parts for an official Marksman 39 mm long](stl/clan2830-marksman-mini.zip) |
 | MASH Truck Mk-IVSR | Unit designer: Salvage Rights Archive Team. From an idea by ammoman. | [Mini, 23 mm tall](stl/mash-mini.zip)<br>[Display, 82 mm tall](stl/mash-display.zip) |
 | Mastermind Mobile HQ | Unit designer: Akula. | [Mini, 20 mm tall](stl/mastermind-mini.zip)<br>[Display, 72 mm tall](stl/mastermind-display.zip) |
 | Matriarch Class Destroyer DD-M63 | Unit designer: Kit. | [Mini, 14 mm tall](stl/solaris7-vehicle-1159-mini.zip)<br>[Display, 48 mm tall](stl/solaris7-vehicle-1159-display.zip) |
 | Maultier Hover Scout | Unit designer: Tigershark. | [Mini, 15 mm tall](stl/solaris7-vehicle-1846-mini.zip)<br>[Display, 52 mm tall](stl/solaris7-vehicle-1846-display.zip) |
+| Maultier II 2830 | Unit designer: James Shirley. | [Mini, 1 part for an official Maultier 31 mm long](stl/clan2830-maultier-ii-mini.zip) |
+| Maxim C | Unit designer: Lonely Coyote. | [Mini, 3 parts for an official Maxim 42 mm long](stl/solaris7-vehicle-544c-mini.zip) |
 | McDonnel Landing Craft LCAC-24A | Unit designer: Kit. | [Mini, 17 mm tall](stl/solaris7-vehicle-1160-mini.zip)<br>[Display, 60 mm tall](stl/solaris7-vehicle-1160-display.zip) |
 | Mechanized Infantry Carrier (Hover) Machine Gun | Unit designer: unknown. | [Mini, 15 mm tall](stl/comstar-mic-hover-mg-mini.zip)<br>[Display, 53 mm tall](stl/comstar-mic-hover-mg-display.zip) |
 | Mechanized Infantry Carrier (Hover) Small Pulse Laser | Unit designer: unknown. | [Mini, 15 mm tall](stl/comstar-mic-hover-spl-mini.zip)<br>[Display, 53 mm tall](stl/comstar-mic-hover-spl-display.zip) |
@@ -1650,12 +1688,14 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Militia Unit II SRM | Unit designer: .Dragon. | [Mini, 16 mm tall](stl/solaris7-vehicle-article-militia-unit-ii-srm-mini.zip)<br>[Display, 57 mm tall](stl/solaris7-vehicle-article-militia-unit-ii-srm-display.zip) |
 | Mini Mac | Unit designer: H. B. | [Mini, 19 mm tall](stl/fw-mini-mac-mini.zip)<br>[Display, 67 mm tall](stl/fw-mini-mac-display.zip) |
 | Minister's Car | Unit designer: GALS. | [Mini, 10 mm tall](stl/bcg3025-minister-s-car-mini.zip)<br>[Display, 35 mm tall](stl/bcg3025-minister-s-car-display.zip) |
+| Mobile Hyperpulse Generator Command 2830 | Unit designer: James Shirley. | [Mini, 11 parts for an official Mobile HPG 37 mm long](stl/clan2830-mobile-hyperpulse-generator-command-mini.zip) |
 | Mongoose VTOL VT-4 | Unit designer: H. B. | [Mini, 20 mm tall](stl/fw-vt-4-mini.zip)<br>[Display, 70 mm tall](stl/fw-vt-4-display.zip) |
 | Moon Wyvern APC | Unit designer: Ice Hellion. | [Mini, 11 mm tall](stl/solaris7-vehicle-story-moon-wyvern-apc-mini.zip)<br>[Display, 36 mm tall](stl/solaris7-vehicle-story-moon-wyvern-apc-display.zip) |
 | Mountaineer Tactical Truck MTT-B1 | Unit designer: Madhatter. | [Mini, 17 mm tall](stl/solaris7-vehicle-1286-mini.zip)<br>[Display, 59 mm tall](stl/solaris7-vehicle-1286-display.zip) |
 | Nagareboshi H | Unit designer: Orochi Cavalcanti. | [Mini, 11 mm tall](stl/solaris7-vehicle-531-mini.zip)<br>[Display, 37 mm tall](stl/solaris7-vehicle-531-display.zip) |
 | Nelfeld Plone Medium Tank Alpha | Unit designer: M-Suzuki. | [Mini, 16 mm tall](stl/bcg3025-nelfeld-plone-medium-tank-alpha-mini.zip)<br>[Display, 55 mm tall](stl/bcg3025-nelfeld-plone-medium-tank-alpha-display.zip) |
 | New Tank | Unit designer: Fulcrum. | [Mini, 16 mm tall](stl/btbooks-new-tank-mini.zip)<br>[Display, 56 mm tall](stl/btbooks-new-tank-display.zip) |
+| Nightshade 2830 | Unit designer: James Shirley. | [Mini, 3 parts for an official Nightshade 31 mm long](stl/clan2830-nightshade-mini.zip) |
 | Nimrod MFV-C2 | Unit designer: David Kennerly. | [Mini, 24 mm tall](stl/nimrod-mini.zip)<br>[Display, 85 mm tall](stl/nimrod-display.zip) |
 | Oldsmobile Cutlass Police Interceptor | Unit designer: unknown. | [Mini, 11 mm tall](stl/aber-oldsmobile-cutlass-mini.zip)<br>[Display, 38 mm tall](stl/aber-oldsmobile-cutlass-display.zip) |
 | Olympian OL-5TC | Unit designer: Akula. | [Mini, 23 mm tall](stl/olympian-mini.zip)<br>[Display, 80 mm tall](stl/olympian-display.zip) |
@@ -1664,14 +1704,18 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Onager ONG-1B | Unit designer: Akula. | [Mini, 24 mm tall](stl/onager-mini.zip)<br>[Display, 86 mm tall](stl/onager-display.zip) |
 | One Way Ticket OWT-01 | Unit designer: Strange_novice. | [Mini, 15 mm tall](stl/btbooks-owt-01-mini.zip)<br>[Display, 51 mm tall](stl/btbooks-owt-01-display.zip) |
 | Oni Girl | Unit designer: Strange_novice. | [Mini, 19 mm tall](stl/btbooks-oni-girl-mini.zip)<br>[Display, 66 mm tall](stl/btbooks-oni-girl-display.zip) |
+| Ontos 2830 | Unit designer: James Shirley. | [Mini, 4 parts for an official Ontos 43 mm long](stl/clan2830-ontos-mini.zip) |
 | Outback OTB-1SW | Unit designer: Brian/Perrin42. | [Mini, 20 mm tall](stl/outback-mini.zip)<br>[Display, 69 mm tall](stl/outback-display.zip) |
 | Outback OTB-2SW | Unit designer: Brian/Perrin42. | [Mini, 20 mm tall](stl/outback2-mini.zip)<br>[Display, 69 mm tall](stl/outback2-display.zip) |
 | Outrider Hover Scout | Unit designer: Grey's Shadow. | [Mini, 15 mm tall](stl/sarna-outrider-mini.zip)<br>[Display, 50 mm tall](stl/sarna-outrider-display.zip) |
+| Packrat LRPV 2830 | Unit designer: James Shirley. | [Mini, 1 part for an official Packrat 31 mm long](stl/clan2830-packrat-lrpv-mini.zip) |
+| Padilla Heavy Artillery Tank 2830 | Unit designer: James Shirley. | [Mini, 1 part for an official Padilla 42 mm long](stl/clan2830-padilla-heavy-artillery-tank-mini.zip) |
 | Panache Coast Guard Cutter | Unit designer: unknown. | [Mini, 17 mm tall](stl/aber-panache-mini.zip)<br>[Display, 59 mm tall](stl/aber-panache-display.zip) |
 | PanzerIII PZKF-H | Unit designer: Blood Rose. | [Mini, 14 mm tall](stl/solaris7-vehicle-2238-mini.zip)<br>[Display, 49 mm tall](stl/solaris7-vehicle-2238-display.zip) |
 | PanzerIV PZKF-F | Unit designer: Blood Rose. | [Mini, 14 mm tall](stl/solaris7-vehicle-2237-mini.zip)<br>[Display, 50 mm tall](stl/solaris7-vehicle-2237-display.zip) |
 | PathFinder PFI-H1 | Unit designer: Lonely Coyote. | [Mini, 20 mm tall](stl/solaris7-vehicle-739-mini.zip)<br>[Display, 69 mm tall](stl/solaris7-vehicle-739-display.zip) |
 | PathFinder PFI-K7 | Unit designer: Lonely Coyote. | [Mini, 20 mm tall](stl/solaris7-vehicle-740-mini.zip)<br>[Display, 69 mm tall](stl/solaris7-vehicle-740-display.zip) |
+| Pegasus C | Unit designer: Lonely Coyote. | [Mini, 3 parts for an official Pegasus 33 mm long](stl/solaris7-vehicle-534-mini.zip) |
 | Pershing 2 M24TAR | Unit designer: Ajac. | [Mini, 21 mm tall](stl/solaris7-vehicle-120-mini.zip)<br>[Display, 74 mm tall](stl/solaris7-vehicle-120-display.zip) |
 | Perun A | Unit designer: Thunder. | [Mini, 16 mm tall](stl/solaris7-vehicle-2236-a-mini.zip)<br>[Display, 57 mm tall](stl/solaris7-vehicle-2236-a-display.zip) |
 | Perun A2 | Unit designer: Thunder. | [Mini, 16 mm tall](stl/solaris7-vehicle-2236-a2-mini.zip)<br>[Display, 57 mm tall](stl/solaris7-vehicle-2236-a2-display.zip) |
@@ -1690,6 +1734,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Pin Pricker PP-1 | Unit designer: J. B. | [Mini, 18 mm tall](stl/fw-pin-pricker-mini.zip)<br>[Display, 62 mm tall](stl/fw-pin-pricker-display.zip) |
 | Poltergeist Missile Carrier | Unit designer: Rifleman Taro. | [Mini, 14 mm tall](stl/bcg3025-poltergeist-missile-carrier-mini.zip)<br>[Display, 50 mm tall](stl/bcg3025-poltergeist-missile-carrier-display.zip) |
 | Protector PSBT-3T | Unit designer: Thunder. | [Mini, 17 mm tall](stl/solaris7-vehicle-1908-mini.zip)<br>[Display, 59 mm tall](stl/solaris7-vehicle-1908-display.zip) |
+| Puma 2830 | Unit designer: James Shirley. | [Mini, 11 parts for an official Puma 45 mm long](stl/clan2830-puma-mini.zip) |
 | R-Nalkurs Mobile Firing Point | Unit designer: M-Suzuki. | [Mini, 18 mm tall](stl/bcg3025-r-nalkurs-mobile-firing-point-mini.zip)<br>[Display, 62 mm tall](stl/bcg3025-r-nalkurs-mobile-firing-point-display.zip) |
 | Ragrat Support Vehicle | Unit designer: MT.fuji. | [Mini, 17 mm tall](stl/bcg3025-ragrat-support-vehicle-mini.zip)<br>[Display, 58 mm tall](stl/bcg3025-ragrat-support-vehicle-display.zip) |
 | Rampant MBT | Unit designer: User S.W. | [Mini, 20 mm tall](stl/solaris7-vehicle-1871-mini.zip)<br>[Display, 72 mm tall](stl/solaris7-vehicle-1871-display.zip) |
@@ -1701,7 +1746,13 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Rhino 2830 | Unit designer: James Shirley. | [Mini, 19 mm tall](stl/clan2830-rhino-mini.zip)<br>[Display, 65 mm tall](stl/clan2830-rhino-display.zip) |
 | RHINO Minesweeper M21 | Unit designer: User J.D. (4). | [Mini, 17 mm tall](stl/solaris7-vehicle-42-mini.zip)<br>[Display, 58 mm tall](stl/solaris7-vehicle-42-display.zip) |
 | Rhinosore | Unit designer: unknown. | [Mini, 16 mm tall](stl/fw-rhinosore-mini.zip)<br>[Display, 54 mm tall](stl/fw-rhinosore-display.zip) |
+| Ripper 2830 | Unit designer: James Shirley. | [Mini, 2 parts for an official Ripper 33 mm long](stl/clan2830-ripper-mini.zip) |
 | Rising Fast Combat Vehicle | Unit designer: Hajime. | [Mini, 13 mm tall](stl/bcg3025-rising-fast-combat-vehicle-mini.zip)<br>[Display, 44 mm tall](stl/bcg3025-rising-fast-combat-vehicle-display.zip) |
+| S-Series Hovertank Pegasus | Unit designer: JoeBlak. | [Mini, 1 part for an official Pegasus 36 mm long](stl/solaris7-vehicle-2193-pegasus-mini.zip) |
+| S-Series Hovertank Regulator | Unit designer: JoeBlak. | [Mini, 2 parts for an official Regulator 36 mm long](stl/solaris7-vehicle-2193-regulator-mini.zip) |
+| S-Series Hovertank Saladin | Unit designer: JoeBlak. | [Mini, 1 part for an official Saladin 36 mm long](stl/solaris7-vehicle-2193-saladin-mini.zip) |
+| S-Series Hovertank Saracen | Unit designer: JoeBlak. | [Mini, 1 part for an official Saracen 36 mm long](stl/solaris7-vehicle-2193-saracen-mini.zip) |
+| S-Series Hovertank Scimitar | Unit designer: JoeBlak. | [Mini, 1 part for an official Scimitar 36 mm long](stl/solaris7-vehicle-2193-scimitar-mini.zip) |
 | Sabre M3A70 A | Unit designer: Billybones. | [Mini, 18 mm tall](stl/sabre41a-mini.zip)<br>[Display, 62 mm tall](stl/sabre41a-display.zip) |
 | Sabre M3A70 B | Unit designer: Billybones. | [Mini, 18 mm tall](stl/sabre41b-mini.zip)<br>[Display, 61 mm tall](stl/sabre41b-display.zip) |
 | Sabre M3A70 C | Unit designer: Billybones. | [Mini, 20 mm tall](stl/sabre41c-mini.zip)<br>[Display, 72 mm tall](stl/sabre41c-display.zip) |
@@ -1713,6 +1764,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Savanah Scout Car | Unit designer: unknown. | [Mini, 11 mm tall](stl/fw-savanah-mini.zip)<br>[Display, 39 mm tall](stl/fw-savanah-display.zip) |
 | Sawtooth Class Attack Sub SSF-Sawtooth | Unit designer: Kit. | [Mini, 16 mm tall](stl/solaris7-vehicle-1111-mini.zip)<br>[Display, 57 mm tall](stl/solaris7-vehicle-1111-display.zip) |
 | Schmeiss Polar Fast Support Vehicle | Unit designer: M-Suzuki. | [Mini, 15 mm tall](stl/bcg3025-schmeiss-polar-fast-support-vehicle-mini.zip)<br>[Display, 53 mm tall](stl/bcg3025-schmeiss-polar-fast-support-vehicle-display.zip) |
+| Schrek PPC Carrier 2830 | Unit designer: James Shirley. | [Mini, 3 parts for an official Schrek 43 mm long](stl/clan2830-schrek-ppc-carrier-mini.zip) |
 | Schützenpanzerwagen SD-KFZ 12A | Unit designer: unknown. | [Mini, 16 mm tall](stl/comstar-sd-kfz-12a-mini.zip)<br>[Display, 56 mm tall](stl/comstar-sd-kfz-12a-display.zip) |
 | Schützenpanzerwagen SD-KFZ 12AMP (Amphibious) | Unit designer: unknown. | [Mini, 16 mm tall](stl/comstar-sd-kfz-12amp-mini.zip)<br>[Display, 56 mm tall](stl/comstar-sd-kfz-12amp-display.zip) |
 | Schützenpanzerwagen SD-KFZ 12C (Command) | Unit designer: unknown. | [Mini, 19 mm tall](stl/comstar-sd-kfz-12c-mini.zip)<br>[Display, 66 mm tall](stl/comstar-sd-kfz-12c-display.zip) |
@@ -1722,6 +1774,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Silverback SVR-3C | Unit designer: Lonely Coyote. | [Mini, 20 mm tall](stl/solaris7-vehicle-734-mini.zip)<br>[Display, 68 mm tall](stl/solaris7-vehicle-734-display.zip) |
 | Spada Mk-1 | Unit designer: Undertaker. | [Mini, 15 mm tall](stl/solaris7-vehicle-489-mini.zip)<br>[Display, 52 mm tall](stl/solaris7-vehicle-489-display.zip) |
 | Springer Personnel Hover Tank | Unit designer: Knightmare. | [Mini, 11 mm tall](stl/solaris7-bay-nb-springer-personnel-hover-tank-mini.zip)<br>[Display, 36 mm tall](stl/solaris7-bay-nb-springer-personnel-hover-tank-display.zip) |
+| SRM Carrier 2830 | Unit designer: James Shirley. | [Mini, 1 part for an official SRM Carrier 35 mm long](stl/clan2830-srm-carrier-mini.zip) |
 | Stag STAG-02-3 | Unit designer: master arminas. | [Mini, 16 mm tall](stl/solaris7-vehicle-1852-stag-02-3-mini.zip)<br>[Display, 54 mm tall](stl/solaris7-vehicle-1852-stag-02-3-display.zip) |
 | Steel Horse Heavy Pursuit Tank 2830 | Unit designer: James Shirley. | [Mini, 20 mm tall](stl/clan2830-steel-horse-heavy-pursuit-tank-mini.zip)<br>[Display, 68 mm tall](stl/clan2830-steel-horse-heavy-pursuit-tank-display.zip) |
 | Stingray II Light Tank | Unit designer: M-Suzuki. | [Mini, 17 mm tall](stl/bcg3025-stingray-ii-light-tank-mini.zip)<br>[Display, 60 mm tall](stl/bcg3025-stingray-ii-light-tank-display.zip) |
@@ -1745,6 +1798,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | The Fly | Unit designer: H. B. | [Mini, 18 mm tall](stl/fw-the-fly-mini.zip)<br>[Display, 62 mm tall](stl/fw-the-fly-display.zip) |
 | The Killer | Unit designer: H. B. | [Mini, 18 mm tall](stl/fw-the-killer-mini.zip)<br>[Display, 63 mm tall](stl/fw-the-killer-display.zip) |
 | Thief Scout Tank 2830 | Unit designer: James Shirley. | [Mini, 15 mm tall](stl/clan2830-thief-scout-tank-mini.zip)<br>[Display, 52 mm tall](stl/clan2830-thief-scout-tank-display.zip) |
+| Thor 2830 | Unit designer: James Shirley. | [Mini, 3 parts for an official Thor 38 mm long](stl/clan2830-thor-mini.zip) |
 | Tiger Mk. I TGR-8S | Unit designer: Akula. | [Mini, 18 mm tall](stl/tiger1-mini.zip)<br>[Display, 61 mm tall](stl/tiger1-display.zip) |
 | Tiger Mk. II TGR-9S | Unit designer: Akula. | [Mini, 24 mm tall](stl/tiger2-mini.zip)<br>[Display, 83 mm tall](stl/tiger2-display.zip) |
 | Tracked Prime Mover PM-T1 | Unit designer: Akula. | [Mini, 20 mm tall](stl/primemover-mini.zip)<br>[Display, 70 mm tall](stl/primemover-display.zip) |
@@ -1756,10 +1810,13 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | U-Nadir Light Tank | Unit designer: M-Suzuki. | [Mini, 18 mm tall](stl/bcg3025-u-nadir-light-tank-mini.zip)<br>[Display, 61 mm tall](stl/bcg3025-u-nadir-light-tank-display.zip) |
 | Ultra Heavy Transport | Unit designer: K. S. | [Mini, 21 mm tall](stl/fw-ultra-heavy-transport-mini.zip)<br>[Display, 75 mm tall](stl/fw-ultra-heavy-transport-display.zip) |
 | Vampire Heavy Tank | Unit designer: MT.fuji. | [Mini, 21 mm tall](stl/bcg3025-vampire-heavy-tank-mini.zip)<br>[Display, 72 mm tall](stl/bcg3025-vampire-heavy-tank-display.zip) |
+| Vedette 2830 | Unit designer: James Shirley. | [Mini, 1 part for an official Vedette 35 mm long](stl/clan2830-vedette-mini.zip) |
+| Vedette Refit | Unit designer: l3lackhorse. | [Mini, 4 parts for an official Vedette 35 mm long](stl/solaris7-vehicle-2021-mini.zip) |
 | Vengeance Long Tom Carrier | Unit designer: unknown. | [Mini, 21 mm tall](stl/fw-vengeance-mini.zip)<br>[Display, 73 mm tall](stl/fw-vengeance-display.zip) |
 | Venus Fly Trap | Unit designer: unknown. | [Mini, 15 mm tall](stl/fw-venus-fly-trap-mini.zip)<br>[Display, 52 mm tall](stl/fw-venus-fly-trap-display.zip) |
 | Vien Combat Scout Car | Unit designer: M-Suzuki. | [Mini, 16 mm tall](stl/bcg3025-vien-combat-scout-car-mini.zip)<br>[Display, 57 mm tall](stl/bcg3025-vien-combat-scout-car-display.zip) |
 | Vigil VGL-1SW | Unit designer: Brian/Perrin42. | [Mini, 17 mm tall](stl/vigil-mini.zip)<br>[Display, 60 mm tall](stl/vigil-display.zip) |
+| Von Luckner 2830 | Unit designer: James Shirley. | [Mini, 7 parts for an official Von Luckner 38 mm long](stl/clan2830-von-luckner-mini.zip) |
 | Waiter Scout Vehicle | Unit designer: MT.fuji. | [Mini, 12 mm tall](stl/bcg3025-waiter-scout-vehicle-mini.zip)<br>[Display, 42 mm tall](stl/bcg3025-waiter-scout-vehicle-display.zip) |
 | Walker Light Airmobile Tank | Unit designer: Ajac. | [Mini, 17 mm tall](stl/solaris7-vehicle-183-mini.zip)<br>[Display, 59 mm tall](stl/solaris7-vehicle-183-display.zip) |
 | Wasp 2X | Unit designer: Lycaon. | [Mini, 18 mm tall](stl/solaris7-vehicle-715-mini.zip)<br>[Display, 62 mm tall](stl/solaris7-vehicle-715-display.zip) |
@@ -1772,6 +1829,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Wraith WRTH-1XA | Unit designer: Freeloader. | [Mini, 9 mm tall](stl/solaris7-vehicle-forum-wraith-wrth-1xa-mini.zip)<br>[Display, 30 mm tall](stl/solaris7-vehicle-forum-wraith-wrth-1xa-display.zip) |
 | Yojimbo Patrol | Unit designer: truegrit. | [Mini, 18 mm tall](stl/solaris7-vehicle-892-mini.zip)<br>[Display, 63 mm tall](stl/solaris7-vehicle-892-display.zip) |
 | Zafir II Heavy Tank | Unit designer: Knightmare. | [Mini, 17 mm tall](stl/solaris7-vehicle-1730-mini.zip)<br>[Display, 58 mm tall](stl/solaris7-vehicle-1730-display.zip) |
+| Zephyr 2830 | Unit designer: James Shirley. | [Mini, 1 part for an official Zephyr 35 mm long](stl/clan2830-zephyr-mini.zip) |
 
 ## Ships
 
@@ -1811,10 +1869,13 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Firefly Modular Dropship FFLY-MC | Unit designer: James the Dark. | [AeroTech size, 26 mm tall](stl/solaris7-ship-495-mini.zip)<br>[BattleMech size, 243 mm at its longest, in 3 parts](stl/solaris7-ship-495-battlemech.zip) |
 | Fletcher Destroyer | Unit designer: Ajac. | [Mini, 31 mm tall](stl/solaris7-ship-28-mini.zip) |
 | Flyswatter | Unit designer: .Dragon. | [AeroTech size, 30 mm tall](stl/solaris7-bay-nb-flyswatter-mini.zip)<br>[BattleMech size, 283 mm at its longest, in 8 parts](stl/solaris7-bay-nb-flyswatter-battlemech.zip) |
+| Foot | Unit designer: Thunder. | [AeroTech size, 39 mm tall](stl/solaris7-ship-1413-mini.zip)<br>[BattleMech size, 409 mm at its longest, in 8 parts](stl/solaris7-ship-1413-battlemech.zip) |
 | Gepard Mk.I | Unit designer: OdMagnus. | [AeroTech size, 26 mm tall](stl/solaris7-ship-4-mini.zip)<br>[BattleMech size, 384 mm at its longest, in 4 parts](stl/solaris7-ship-4-battlemech.zip) |
+| Grackle Assault Dropship | Unit designer: LostInSpace. | [AeroTech size, 34 mm tall](stl/solaris7-ship-960-mini.zip)<br>[BattleMech size, 364 mm at its longest, in 8 parts](stl/solaris7-ship-960-battlemech.zip) |
 | Great Spire | Unit designer: Prince. | [Mini, 38 mm tall](stl/solaris7-bay-great-spire-mini.zip) |
 | Halifax Battlecruiser | Unit designer: Anthony. | [Mini, 25 mm tall](stl/solaris7-ship-85-mini.zip) |
 | Hector (Assault DropShip) | Unit designer: unknown. | [AeroTech size, 22 mm tall](stl/gaussbear-hector-mini.zip)<br>[BattleMech size, 306 mm at its longest, in 6 parts](stl/gaussbear-hector-battlemech.zip) |
+| Herlig | Unit designer: Knightmare. | [AeroTech size, 29 mm tall](stl/solaris7-bay-nb-herlig-mini.zip)<br>[BattleMech size, 206 mm at its longest, in 1 part](stl/solaris7-bay-nb-herlig-battlemech.zip) |
 | Hill Class WarShip Tender | Unit designer: Kit. | [Mini, 26 mm tall](stl/solaris7-ship-933-mini.zip) |
 | Hokosaki class Frigate | Unit designer: serack. | [Mini, 30 mm tall](stl/solaris7-ship-1333-mini.zip) |
 | Hunting Hawk II SKDS | Unit designer: User K.K. | [AeroTech size, 25 mm tall](stl/solaris7-ship-527-mini.zip)<br>[BattleMech size, 469 mm at its longest, in 7 parts](stl/solaris7-ship-527-battlemech.zip) |
@@ -1825,6 +1886,8 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Iowa II Battleship | Unit designer: Ajac. | [Mini, 31 mm tall](stl/solaris7-ship-27-mini.zip) |
 | Ipiros Corvette/picket | Unit designer: Ajac. | [Mini, 31 mm tall](stl/solaris7-ship-38-mini.zip) |
 | IWO JIMA class | Unit designer: Ajac. | [Mini, 34 mm tall](stl/solaris7-ship-12-mini.zip) |
+| Junshi-Tei | Unit designer: cavalcanti. | [AeroTech size, 38 mm tall](stl/solaris7-bay-nb-junshi-tei-mini.zip)<br>[BattleMech size, 448 mm at its longest, in 12 parts](stl/solaris7-bay-nb-junshi-tei-battlemech.zip) |
+| Ketsurui | Unit designer: cavalcanti. | [AeroTech size, 43 mm tall](stl/solaris7-bay-nb-ketsurui-mini.zip)<br>[BattleMech size, 754 mm at its longest, in 45 parts](stl/solaris7-bay-nb-ketsurui-battlemech.zip) |
 | Klinkin Destroyer | Unit designer: Ajac. | [Mini, 30 mm tall](stl/solaris7-ship-13-mini.zip) |
 | Kogge | Unit designer: icehellion. | [Mini, 30 mm tall](stl/solaris7-bay-kogge-mini.zip) |
 | Kortenaer monitor | Unit designer: Ajac. | [Mini, 24 mm tall](stl/solaris7-ship-103-mini.zip) |
@@ -1833,28 +1896,37 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Leopard-SKDS VISM | Unit designer: User K.K. | [AeroTech size, 9 parts for an official Leopard 22 mm from nose to tail](stl/solaris7-ship-534-mini.zip)<br>[BattleMech size, 9 parts for an official Leopard 232 mm from nose to tail](stl/solaris7-ship-534-battlemech.zip) |
 | Leyte Gulf Battlecruiser | Unit designer: Anthony. | [Mini, 27 mm tall](stl/solaris7-ship-48-mini.zip) |
 | Libertad class Corvette Block II | Unit designer: serack. | [Mini, 27 mm tall](stl/solaris7-ship-1293-mini.zip) |
+| Lion Rampant SKDS | Unit designer: User K.K. | [AeroTech size, 30 mm tall](stl/solaris7-ship-531-mini.zip)<br>[BattleMech size, 349 mm at its longest, in 8 parts](stl/solaris7-ship-531-battlemech.zip) |
 | Lionheart (Destroyer) | Unit designer: Warhawk. | [Mini, 27 mm tall](stl/solaris7-ship-1359-mini.zip) |
 | Lone Wolf | Unit designer: User R.K. (2). | [AeroTech size, 24 mm tall](stl/solaris7-bay-forum-lone-wolf-mini.zip)<br>[BattleMech size, 501 mm at its longest, in 6 parts](stl/solaris7-bay-forum-lone-wolf-battlemech.zip) |
 | Lutjens Destroyer | Unit designer: Ajac. | [Mini, 31 mm tall](stl/solaris7-ship-202-mini.zip) |
+| Magistrate Class "Pocket WarShip" | Unit designer: Knightmare. | [AeroTech size, 36 mm tall](stl/solaris7-ship-1340-mini.zip)<br>[BattleMech size, 357 mm at its longest, in 9 parts](stl/solaris7-ship-1340-battlemech.zip) |
 | Maine Battleship | Unit designer: Ajac. | [Mini, 27 mm tall](stl/solaris7-ship-310-mini.zip) |
 | Mammoth SCTV | Unit designer: .Dragon. | [AeroTech size, 29 parts for an official Mammoth 45 mm from nose to tail](stl/solaris7-bay-nb-mammoth-sctv-mini.zip)<br>[BattleMech size, 29 parts for an official Mammoth 599 mm from nose to tail](stl/solaris7-bay-nb-mammoth-sctv-battlemech.zip) |
 | Mandrake Class Light Cruiser | Unit designer: Kit. | [Mini, 28 mm tall](stl/solaris7-ship-873-mini.zip) |
 | Matador (Assault DropShip) | Unit designer: unknown. | [AeroTech size, 21 mm tall](stl/gaussbear-matador-mini.zip)<br>[BattleMech size, 233 mm at its longest, in 4 parts](stl/gaussbear-matador-battlemech.zip) |
 | Melissa Steiner-Davion | Unit designer: Skystriker. | [Mini, 28 mm tall](stl/solaris7-ship-991-mini.zip) |
+| Metal Storm | Unit designer: Captain. | [AeroTech size, 28 mm tall](stl/solaris7-bay-metal-storm-mini.zip)<br>[BattleMech size, 385 mm at its longest, in 8 parts](stl/solaris7-bay-metal-storm-battlemech.zip) |
 | Monterey Cruiser | Unit designer: Ajac. | [Mini, 25 mm tall](stl/solaris7-ship-47-mini.zip) |
 | Navarone | Unit designer: Halvagor. | [Mini, 41 mm tall](stl/solaris7-ship-1155-mini.zip) |
 | Night Wing II Survelliance | Unit designer: Ajac. | [Mini, 22 mm tall](stl/solaris7-ship-177-mini.zip) |
 | Northampton Observation Ship | Unit designer: Warhawk. | [Mini, 29 mm tall](stl/solaris7-ship-684-mini.zip) |
 | Onigumi (Assault DropShip) | Unit designer: ketsuen_ryu. | [AeroTech size, 19 mm tall](stl/dragons-teeth-onigumi-mini.zip)<br>[BattleMech size, 395 mm at its longest, in 4 parts](stl/dragons-teeth-onigumi-battlemech.zip) |
+| Outpost Arcturus-1 | Unit designer: Nova Captain Daniel. | [AeroTech size, 38 mm tall](stl/solaris7-ship-1114-mini.zip)<br>[BattleMech size, 448 mm at its longest, in 15 parts](stl/solaris7-ship-1114-battlemech.zip) |
 | Overlord C-2 SKDS | Unit designer: User K.K. | [AeroTech size, 13 parts for an official Overlord-C 33 mm from nose to tail](stl/solaris7-ship-530-mini.zip)<br>[BattleMech size, 13 parts for an official Overlord-C 488 mm from nose to tail](stl/solaris7-ship-530-battlemech.zip) |
 | Pachyderm (JumpShip) | Unit designer: unknown. | [Mini, 33 mm tall](stl/gaussbear-pachyderm-mini.zip) |
 | Panther CV Carrier | Unit designer: Ajac. | [AeroTech size, 26 mm tall](stl/solaris7-ship-20-mini.zip)<br>[BattleMech size, 330 mm at its longest, in 6 parts](stl/solaris7-ship-20-battlemech.zip) |
 | Pearl Harbor QT | Unit designer: serack. | [Mini, 28 mm tall](stl/solaris7-ship-1350-mini.zip) |
 | Pegasus DE | Unit designer: master arminas. | [Mini, 26 mm tall](stl/solaris7-ship-1414-mini.zip) |
 | Piasa Class DropShip | Unit designer: truegrit. | [AeroTech size, 25 mm tall](stl/solaris7-ship-640-mini.zip)<br>[BattleMech size, 374 mm at its longest, in 4 parts](stl/solaris7-ship-640-battlemech.zip) |
+| Pointless PTL-01A | Unit designer: Kelgarian Raptor. | [AeroTech size, 21 mm tall](stl/solaris7-ship-945-mini.zip)<br>[BattleMech size, 131 mm at its longest, in 1 part](stl/solaris7-ship-945-battlemech.zip) |
 | Predator (Pursuit DropShip) | Unit designer: ketsuen_ryu. | [AeroTech size, 20 mm tall](stl/dragons-teeth-predator-mini.zip)<br>[BattleMech size, 306 mm at its longest, in 4 parts](stl/dragons-teeth-predator-battlemech.zip) |
 | Predator assault | Unit designer: Ajac. | [AeroTech size, 24 mm tall](stl/solaris7-ship-21-mini.zip)<br>[BattleMech size, 401 mm at its longest, in 4 parts](stl/solaris7-ship-21-battlemech.zip) |
+| Quantrell Class | Unit designer: Undertaker. | [AeroTech size, 30 mm tall](stl/solaris7-ship-464-mini.zip)<br>[BattleMech size, 295 mm at its longest, in 8 parts](stl/solaris7-ship-464-battlemech.zip) |
+| Raiko (Assault Ship) | Unit designer: Warhawk. | [AeroTech size, 38 mm tall](stl/solaris7-ship-799-mini.zip)<br>[BattleMech size, 289 mm at its longest, in 4 parts](stl/solaris7-ship-799-battlemech.zip) |
+| Red Hawk SKDS | Unit designer: User K.K. | [AeroTech size, 31 mm tall](stl/solaris7-ship-528-mini.zip)<br>[BattleMech size, 305 mm at its longest, in 4 parts](stl/solaris7-ship-528-battlemech.zip) |
 | Richelieu | Unit designer: Knightmare. | [Mini, 35 mm tall](stl/solaris7-bay-richelieu-mini.zip) |
+| Scorpion TroopShip | Unit designer: master arminas. | [AeroTech size, 27 mm tall](stl/solaris7-ship-1168-mini.zip)<br>[BattleMech size, 385 mm at its longest, in 8 parts](stl/solaris7-ship-1168-battlemech.zip) |
 | Skyscreamer | Unit designer: .Dragon. | [Mini, 35 mm tall](stl/solaris7-bay-nb-skyscreamer-mini.zip)<br>[Display, 125 mm tall](stl/solaris7-bay-nb-skyscreamer-display.zip) |
 | Space Ball One | Unit designer: Konehead677. | [Mini, 14 mm tall](stl/solaris7-ship-1166-mini.zip)<br>[Display, 50 mm tall](stl/solaris7-ship-1166-display.zip) |
 | Speedy Boi | Unit designer: Prince. | [Mini, 26 mm tall](stl/solaris7-bay-speedy-boi-mini.zip) |
@@ -1864,12 +1936,14 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Tikonov (Infantry Transport) | Unit designer: unknown. | [Mini, 26 mm tall](stl/gaussbear-tikonov-mini.zip) |
 | Tirpitz class Battleship | Unit designer: serack. | [Mini, 30 mm tall](stl/solaris7-ship-1319-mini.zip) |
 | Triumph C SKDS | Unit designer: User K.K. | [AeroTech size, 13 parts for an official Triumph 39 mm from nose to tail](stl/solaris7-ship-529-mini.zip)<br>[BattleMech size, 13 parts for an official Triumph 453 mm from nose to tail](stl/solaris7-ship-529-battlemech.zip) |
+| Trojan Class | Unit designer: Kit. | [AeroTech size, 33 mm tall](stl/solaris7-ship-885-mini.zip)<br>[BattleMech size, 400 mm at its longest, in 8 parts](stl/solaris7-ship-885-battlemech.zip) |
 | Turkina's Nest (Fleet Replenishment Ship) | Unit designer: unknown. | [Mini, 23 mm tall](stl/gaussbear-turkinas-nest-mini.zip) |
 | Valiant I | Unit designer: Nuts and Bolts catalog. | [Mini, 28 mm tall](stl/solaris7-bay-nb-valiant-i-mini.zip) |
 | Valiant II | Unit designer: Nuts and Bolts catalog. | [Mini, 28 mm tall](stl/solaris7-bay-nb-valiant-ii-mini.zip) |
 | Valiant III | Unit designer: Nuts and Bolts catalog. | [Mini, 28 mm tall](stl/solaris7-bay-nb-valiant-iii-mini.zip) |
 | Victory (Nova Carrier) | Unit designer: unknown. | [AeroTech size, 26 mm tall](stl/marauder-victory-mini.zip)<br>[BattleMech size, 386 mm at its longest, in 6 parts](stl/marauder-victory-battlemech.zip) |
 | Vigilance Class Battlecruiser | Unit designer: Kit. | [Mini, 30 mm tall](stl/solaris7-ship-879-mini.zip) |
+| Warlord class Dropship | Unit designer: serack. | [AeroTech size, 38 mm tall](stl/solaris7-ship-1226-mini.zip)<br>[BattleMech size, 381 mm at its longest, in 8 parts](stl/solaris7-ship-1226-battlemech.zip) |
 | Wolfpac VII | Unit designer: Nuts and Bolts catalog. | [Mini, 25 mm tall](stl/solaris7-bay-nb-wolfpac-vii-mini.zip) |
 | Zhukov | Unit designer: Undertaker. | [Mini, 38 mm tall](stl/solaris7-ship-465-mini.zip) |
 
@@ -1885,6 +1959,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Bloodhawk BLH-1SW | Unit designer: WildWeasel. | [Mini, 26 mm tall](stl/bloodhawk-mini.zip)<br>[Display, 92 mm tall](stl/bloodhawk-display.zip) |
 | Bloodhawk BLH-2SL | Unit designer: WildWeasel. | [Mini, 26 mm tall](stl/bloodhawksl-mini.zip)<br>[Display, 90 mm tall](stl/bloodhawksl-display.zip) |
 | Bloodhawk BLH-2SU | Unit designer: WildWeasel. | [Mini, 25 mm tall](stl/bloodhawksu-mini.zip)<br>[Display, 89 mm tall](stl/bloodhawksu-display.zip) |
+| Boomerang Spotter Plane (RL) | Unit designer: Nova Captain Daniel. | [Mini, 1 part for an official Boomerang Spotter Plane 31 mm long](stl/solaris7-fighter-687-mini.zip) |
 | Cameron Meteor CRM-1C | Unit designer: Nuts and Bolts catalog. | [Mini, 24 mm tall](stl/solaris7-bay-nb-cameron-meteor-crm-1c-mini.zip)<br>[Display, 84 mm tall](stl/solaris7-bay-nb-cameron-meteor-crm-1c-display.zip) |
 | Chasseur CHS-5R | Unit designer: OdMagnus. | [Mini, 28 mm tall](stl/solaris7-fighter-77-mini.zip)<br>[Display, 98 mm tall](stl/solaris7-fighter-77-display.zip) |
 | Conquest CNQST-A105 | Unit designer: Kronos_Riker. | [Mini, 28 mm tall](stl/solaris7-fighter-551-mini.zip)<br>[Display, 98 mm tall](stl/solaris7-fighter-551-display.zip) |
@@ -1928,6 +2003,60 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Verreaux VER-2D | Unit designer: Knightmare. | [Mini, 27 mm tall](stl/solaris7-fighter-5-mini.zip)<br>[Display, 95 mm tall](stl/solaris7-fighter-5-display.zip) |
 | Warthog II A-102 | Unit designer: Ajac. | [Mini, 23 mm tall](stl/solaris7-fighter-16-mini.zip)<br>[Display, 80 mm tall](stl/solaris7-fighter-16-display.zip) |
 
+## Battle armor
+
+| Unit | Credit | Files |
+| --- | --- | --- |
+| Aqua 1A | Unit designer: Silent_Coyote. | [Mini, 27 mm tall](stl/solaris7-suit-99-mini.zip)<br>[Display, 96 mm tall](stl/solaris7-suit-99-display.zip) |
+| Azrael Battle Armor | Unit designer: Doc. | [Mini, 29 mm tall](stl/solaris7-suit-136-mini.zip)<br>[Display, 102 mm tall](stl/solaris7-suit-136-display.zip) |
+| Bloodhound Quad Battle Armor | Unit designer: Doc. | [Mini, 20 mm tall](stl/solaris7-suit-89-mini.zip)<br>[Display, 72 mm tall](stl/solaris7-suit-89-display.zip) |
+| Champion Assault Battle Armor CHP-X | Unit designer: Doc. | [Mini, 27 mm tall](stl/solaris7-suit-87-mini.zip)<br>[Display, 96 mm tall](stl/solaris7-suit-87-display.zip) |
+| Crimson Wrath | Unit designer: User S.D. | [Mini, 27 mm tall](stl/solaris7-suit-119-mini.zip)<br>[Display, 96 mm tall](stl/solaris7-suit-119-display.zip) |
+| Devestator | Unit designer: Ajac. | [Mini, 25 mm tall](stl/solaris7-suit-28-mini.zip)<br>[Display, 89 mm tall](stl/solaris7-suit-28-display.zip) |
+| Dragoon | Unit designer: steelviper. | [Mini, 27 mm tall](stl/solaris7-suit-forum-dragoon-mini.zip)<br>[Display, 94 mm tall](stl/solaris7-suit-forum-dragoon-display.zip) |
+| Elemental Mk. II | Unit designer: Doc. | [Mini, 2 parts for an official Elemental 12 mm tall](stl/solaris7-suit-4-mini.zip) |
+| Erinyes Battle Armor | Unit designer: Doc. | [Mini, 29 mm tall](stl/solaris7-suit-11-mini.zip)<br>[Display, 102 mm tall](stl/solaris7-suit-11-display.zip) |
+| Fa Shih Mk. II | Unit designer: Doc. | [Mini, 1 part for an official Fa Shih 16 mm tall](stl/solaris7-suit-130-mini.zip) |
+| Gladiator Powered Armor | Unit designer: Doc. | [Mini, 27 mm tall](stl/solaris7-suit-5-mini.zip)<br>[Display, 94 mm tall](stl/solaris7-suit-5-display.zip) |
+| Gremlin Battle Armor | Unit designer: Doc. | [Mini, 26 mm tall](stl/solaris7-suit-58-mini.zip)<br>[Display, 90 mm tall](stl/solaris7-suit-58-display.zip) |
+| Grenadier Battle Armor | Unit designer: Doc. | [Mini, 3 parts for an official Grenadier 14 mm tall](stl/solaris7-suit-7-mini.zip) |
+| Grizzly Heavy Battle Armor | Unit designer: Doc. | [Mini, 27 mm tall](stl/solaris7-suit-33-mini.zip)<br>[Display, 94 mm tall](stl/solaris7-suit-33-display.zip) |
+| Hoplite | Unit designer: Silent_Coyote. | [Mini, 28 mm tall](stl/solaris7-suit-forum-hoplite-mini.zip)<br>[Display, 98 mm tall](stl/solaris7-suit-forum-hoplite-display.zip) |
+| Juggernaught Assault Battle Armor Lyran | Unit designer: Doc. | [Mini, 25 mm tall](stl/solaris7-suit-17-mini.zip)<br>[Display, 87 mm tall](stl/solaris7-suit-17-display.zip) |
+| Kanazuchi Assault Battle Armor Mk. II | Unit designer: Doc. | [Mini, 5 parts for an official Kanazuchi 14 mm tall](stl/solaris7-suit-30-mini.zip) |
+| Kobold | Unit designer: Dark Moon. | [Mini, 3 parts for an official Kobold 12 mm tall](stl/solaris7-suit-225-mini.zip) |
+| Kobold Battle Armor | Unit designer: Doc. | [Mini, 4 parts for an official Kobold 14 mm tall](stl/solaris7-suit-37-mini.zip) |
+| Krieghund Quad Battle Armor Stealth | Unit designer: Doc. | [Mini, 20 mm tall](stl/solaris7-suit-50-mini.zip)<br>[Display, 69 mm tall](stl/solaris7-suit-50-display.zip) |
+| Lifesaver PA(L) | Unit designer: .Dragon. | [Mini, 26 mm tall](stl/solaris7-suit-96-mini.zip)<br>[Display, 90 mm tall](stl/solaris7-suit-96-display.zip) |
+| Light Infantry Suit LIS-X | Unit designer: Prometheus Fire. | [Mini, 25 mm tall](stl/solaris7-suit-192-mini.zip)<br>[Display, 89 mm tall](stl/solaris7-suit-192-display.zip) |
+| Medium Laser Suit | Unit designer: cavalcanti. | [Mini, 25 mm tall](stl/solaris7-suit-forum-medium-laser-suit-mini.zip)<br>[Display, 89 mm tall](stl/solaris7-suit-forum-medium-laser-suit-display.zip) |
+| Menasor | Unit designer: Ajac. | [Mini, 28 mm tall](stl/solaris7-suit-44-mini.zip)<br>[Display, 98 mm tall](stl/solaris7-suit-44-display.zip) |
+| Myrmidon Assault Battle Armor | Unit designer: Doc. | [Mini, 24 mm tall](stl/solaris7-suit-40-mini.zip)<br>[Display, 86 mm tall](stl/solaris7-suit-40-display.zip) |
+| Nemesis Battle Armor A | Unit designer: Doc. | [Mini, 26 mm tall](stl/solaris7-suit-36-mini.zip)<br>[Display, 92 mm tall](stl/solaris7-suit-36-display.zip) |
+| P-class SAR Powered Armor Upgraded | Unit designer: Doc. | [Mini, 26 mm tall](stl/solaris7-suit-35-mini.zip)<br>[Display, 92 mm tall](stl/solaris7-suit-35-display.zip) |
+| Peacemaker PA SWAT | Unit designer: User M.T. | [Mini, 27 mm tall](stl/solaris7-suit-163-mini.zip)<br>[Display, 95 mm tall](stl/solaris7-suit-163-display.zip) |
+| Polizei PA(L) Suit | Unit designer: Doc. | [Mini, 27 mm tall](stl/solaris7-suit-123-mini.zip)<br>[Display, 97 mm tall](stl/solaris7-suit-123-display.zip) |
+| Poseidon Hardsuit | Unit designer: Doc. | [Mini, 28 mm tall](stl/solaris7-suit-14-mini.zip)<br>[Display, 99 mm tall](stl/solaris7-suit-14-display.zip) |
+| Protector CCBA | Unit designer: steelviper. | [Mini, 26 mm tall](stl/solaris7-suit-forum-protector-ccba-mini.zip)<br>[Display, 92 mm tall](stl/solaris7-suit-forum-protector-ccba-display.zip) |
+| Ranger PA(L) | Unit designer: Doc. | [Mini, 22 mm tall](stl/solaris7-suit-88-mini.zip)<br>[Display, 76 mm tall](stl/solaris7-suit-88-display.zip) |
+| Ravage | Unit designer: Ajac. | [Mini, 25 mm tall](stl/solaris7-suit-45-mini.zip)<br>[Display, 87 mm tall](stl/solaris7-suit-45-display.zip) |
+| Raven | Unit designer: Ajac. | [Mini, 26 mm tall](stl/solaris7-suit-46-mini.zip)<br>[Display, 91 mm tall](stl/solaris7-suit-46-display.zip) |
+| Riker's Medium Suit | Unit designer: CMDR. Riker. | [Mini, 26 mm tall](stl/solaris7-suit-forum-riker-suit-mini.zip)<br>[Display, 92 mm tall](stl/solaris7-suit-forum-riker-suit-display.zip) |
+| Sentinel SNT-1 | Unit designer: Iron Wolf. | [Mini, 31 mm tall](stl/solaris7-suit-208-mini.zip)<br>[Display, 110 mm tall](stl/solaris7-suit-208-display.zip) |
+| Sheriff 1F | Unit designer: Silent_Coyote. | [Mini, 26 mm tall](stl/solaris7-suit-77-mini.zip)<br>[Display, 92 mm tall](stl/solaris7-suit-77-display.zip) |
+| Sidhe Battle Armor | Unit designer: Doc. | [Mini, 30 mm tall](stl/solaris7-suit-51-mini.zip)<br>[Display, 106 mm tall](stl/solaris7-suit-51-display.zip) |
+| Spacer | Unit designer: cavalcanti. | [Mini, 28 mm tall](stl/solaris7-suit-forum-spacer-mini.zip)<br>[Display, 99 mm tall](stl/solaris7-suit-forum-spacer-display.zip) |
+| Staghound Heavy Quad Battle Armor | Unit designer: Doc. | [Mini, 23 mm tall](stl/solaris7-suit-91-mini.zip)<br>[Display, 82 mm tall](stl/solaris7-suit-91-display.zip) |
+| Stalker MK-1 | Unit designer: Spectre. | [Mini, 26 mm tall](stl/solaris7-suit-64-mini.zip)<br>[Display, 91 mm tall](stl/solaris7-suit-64-display.zip) |
+| Stalker MK-2 | Unit designer: Spectre. | [Mini, 23 mm tall](stl/solaris7-suit-65-mini.zip)<br>[Display, 80 mm tall](stl/solaris7-suit-65-display.zip) |
+| Tengu MWDA | Unit designer: truegrit. | [Mini, 1 part for an official Tengu 16 mm tall](stl/solaris7-suit-265-mini.zip) |
+| Ull Heavy Battle Armor | Unit designer: Doc. | [Mini, 27 mm tall](stl/solaris7-suit-16-mini.zip)<br>[Display, 96 mm tall](stl/solaris7-suit-16-display.zip) |
+| Vodyany Battle Armor | Unit designer: Doc. | [Mini, 30 mm tall](stl/solaris7-suit-90-mini.zip)<br>[Display, 105 mm tall](stl/solaris7-suit-90-display.zip) |
+| Wildfire Smoke Jumper Powered Armor | Unit designer: Doc. | [Mini, 25 mm tall](stl/solaris7-suit-34-mini.zip)<br>[Display, 90 mm tall](stl/solaris7-suit-34-display.zip) |
+| Zealot vers-1 | Unit designer: Spectre. | [Mini, 33 mm tall](stl/solaris7-suit-98-mini.zip)<br>[Display, 116 mm tall](stl/solaris7-suit-98-display.zip) |
+| Zha Kuang Heng Xing Battle Armor | Unit designer: Doc. | [Mini, 25 mm tall](stl/solaris7-suit-92-mini.zip)<br>[Display, 89 mm tall](stl/solaris7-suit-92-display.zip) |
+| Zippy z3 | Unit designer: Apo. | [Mini, 22 mm tall](stl/solaris7-suit-406-mini.zip)<br>[Display, 75 mm tall](stl/solaris7-suit-406-display.zip) |
+
 ## Transforming units
 
 | Unit | Credit | Files |
@@ -1954,3 +2083,12 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Ravelin RVL-1J (VTOL mode) | Unit designer: Salvage Rights Archive Team. | [Mini, 26 mm tall](stl/ravelinjv-mini.zip)<br>[Display, 90 mm tall](stl/ravelinjv-display.zip) |
 | Redoubt RDT-1 ('Mech mode) | Unit designer: Salvage Rights Archive Team. | [Mini, 44 mm tall](stl/redoubt-mini.zip)<br>[Display, 159 mm tall](stl/redoubt-display.zip) |
 | Redoubt RDT-1 (Shuttle mode) | Unit designer: Salvage Rights Archive Team. | [Mini, 26 mm tall](stl/redoubts-mini.zip)<br>[Display, 90 mm tall](stl/redoubts-display.zip) |
+
+## ProtoMechs
+
+| Unit | Credit | Files |
+| --- | --- | --- |
+| Minotaur P3 | Unit designer: Prince. | [Mini, 5 parts for an official Minotaur 25 mm tall](stl/solaris7-bay-minotaur-p3-mini.zip) |
+| Orthros | Unit designer: truegrit. | [Mini, 4 parts for an official Orthros 22 mm tall](stl/solaris7-proto-20-mini.zip) |
+| Svartalfa 3 | Unit designer: Prince. | [Mini, 2 parts for an official Svartalfa 30 mm tall](stl/solaris7-bay-svartalfa-3-mini.zip) |
+| Urbanmech Proto 2 | Unit designer: Prince. | [Mini, 4 parts for an official UrbanMech 19 mm tall](stl/solaris7-bay-urbanmech-proto-2-mini.zip) |
