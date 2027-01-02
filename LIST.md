@@ -169,7 +169,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Blue Jay BLU-6J | Unit designer: Wallace-Stone. | [Mini, 25 mm tall](stl/solaris7-8731-mini.zip)<br>[Display, 87 mm tall](stl/solaris7-8731-display.zip) |
 | Blue River BLR-R1 | Unit designer: Hajime. | [Mini, 29 mm tall](stl/bcg3025-blue-river-blr-r1-mini.zip)<br>[Display, 104 mm tall](stl/bcg3025-blue-river-blr-r1-display.zip) |
 | Blueclaw BLW-6Y | Unit designer: Nuts and Bolts catalog. | [Mini, 23 mm tall](stl/solaris7-bay-nb-blueclaw-blw-6y-mini.zip)<br>[Display, 82 mm tall](stl/solaris7-bay-nb-blueclaw-blw-6y-display.zip) |
-| Bolide | Unit designer: Salvage Rights Archive Team. After a miniature by Ashley Pollard (Paint it Pink). | [Mini, 29 mm tall](stl/mektek-bolide-mini.zip)<br>[Display, 102 mm tall](stl/mektek-bolide-display.zip) |
+| Bolide BOL-0E | Unit designer: Salvage Rights Archive Team. After a miniature by Ashley Pollard (Paint it Pink). | [Mini, 29 mm tall](stl/mektek-bolide-mini.zip)<br>[Display, 102 mm tall](stl/mektek-bolide-display.zip) |
 | Boomslang BSG-A | Unit designer: M. S. | [Mini, 26 mm tall](stl/fw-bsg-a-mini.zip)<br>[Display, 92 mm tall](stl/fw-bsg-a-display.zip) |
 | Bottom Flash BFS-4H | Unit designer: M-Suzuki. | [Mini, 27 mm tall](stl/bcg3025-bottom-flash-bfs-4h-mini.zip)<br>[Display, 97 mm tall](stl/bcg3025-bottom-flash-bfs-4h-display.zip) |
 | Bounty BNT-2A | Unit designer: MT.fuji. | [Mini, 28 mm tall](stl/bcg3025-bounty-bnt-2a-mini.zip)<br>[Display, 98 mm tall](stl/bcg3025-bounty-bnt-2a-display.zip) |
@@ -261,7 +261,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Coffin CFN-2E | Unit designer: LoneWolf. | [Mini, 26 mm tall](stl/solaris7-bay-lionel-coffin-cfn-2e-mini.zip)<br>[Display, 93 mm tall](stl/solaris7-bay-lionel-coffin-cfn-2e-display.zip) |
 | Comanche CCH-1A | Unit designer: unknown. | [Mini, 26 mm tall](stl/solaris7-file-comanche6588-mini.zip)<br>[Display, 92 mm tall](stl/solaris7-file-comanche6588-display.zip) |
 | come at me spheroid | Unit designer: Prince. | [Mini, 26 mm tall](stl/solaris7-bay-periphery-stables-archer-2-mini.zip)<br>[Display, 90 mm tall](stl/solaris7-bay-periphery-stables-archer-2-display.zip) |
-| Comet | Unit designer: Ashley of Paint it Pink. | [Mini, 31 mm tall](stl/mektek-comet-mini.zip)<br>[Display, 108 mm tall](stl/mektek-comet-display.zip) |
+| Comet CMT-0T | Unit designer: Ashley of Paint it Pink. | [Mini, 31 mm tall](stl/mektek-comet-mini.zip)<br>[Display, 108 mm tall](stl/mektek-comet-display.zip) |
 | Commander CMD-70 | Unit designer: V. E. | [Mini, 25 mm tall](stl/fw-cmd-70-mini.zip)<br>[Display, 88 mm tall](stl/fw-cmd-70-display.zip) |
 | Commander CMDR-1A | Unit designer: Wallace-Stone. | [Mini, 26 mm tall](stl/solaris7-8706-mini.zip)<br>[Display, 92 mm tall](stl/solaris7-8706-display.zip) |
 | Commander CMDR-3A | Unit designer: Wallace-Stone. | [Mini, 28 mm tall](stl/solaris7-8726-mini.zip)<br>[Display, 99 mm tall](stl/solaris7-8726-display.zip) |
@@ -380,8 +380,8 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Endeavour EN-102 | Unit designer: unknown. | [Mini, 24 mm tall](stl/solaris7-file-endeavour2433-mini.zip)<br>[Display, 86 mm tall](stl/solaris7-file-endeavour2433-display.zip) |
 | Enforced Hammer ESM-R02 | Unit designer: Shotaro. | [Mini, 28 mm tall](stl/bcg3025-enforced-hammer-esm-r02-mini.zip)<br>[Display, 99 mm tall](stl/bcg3025-enforced-hammer-esm-r02-display.zip) |
 | Enigma ENG-DS1 | Unit designer: G.R. | [Mini, 26 mm tall](stl/terrapost-eng-ds1-mini.zip)<br>[Display, 92 mm tall](stl/terrapost-eng-ds1-display.zip) |
-| Envoy | Unit designer: Salvage Rights Archive Team. After a miniature by Ashley Pollard (Paint it Pink). | [Mini, 31 mm tall](stl/mektek-envoy-mini.zip)<br>[Display, 111 mm tall](stl/mektek-envoy-display.zip) |
-| Envoy Gauss | Unit designer: Salvage Rights Archive Team. After a miniature by Ashley Pollard (Paint it Pink). | [Mini, 32 mm tall](stl/mektek-envoy-gauss-mini.zip)<br>[Display, 112 mm tall](stl/mektek-envoy-gauss-display.zip) |
+| Envoy ENV-0Y | Unit designer: Salvage Rights Archive Team. After a miniature by Ashley Pollard (Paint it Pink). | [Mini, 31 mm tall](stl/mektek-envoy-mini.zip)<br>[Display, 111 mm tall](stl/mektek-envoy-display.zip) |
+| Envoy ENV-1Y | Unit designer: Salvage Rights Archive Team. After a miniature by Ashley Pollard (Paint it Pink). | [Mini, 32 mm tall](stl/mektek-envoy-gauss-mini.zip)<br>[Display, 112 mm tall](stl/mektek-envoy-gauss-display.zip) |
 | Epicyon A | Unit designer: acefalcon. | [Mini, 23 mm tall](stl/btbooks-epicyon-a-mini.zip)<br>[Display, 80 mm tall](stl/btbooks-epicyon-a-display.zip) |
 | Epicyon B | Unit designer: acefalcon. | [Mini, 23 mm tall](stl/btbooks-epicyon-b-mini.zip)<br>[Display, 80 mm tall](stl/btbooks-epicyon-b-display.zip) |
 | Epicyon C | Unit designer: acefalcon. | [Mini, 23 mm tall](stl/btbooks-epicyon-c-mini.zip)<br>[Display, 82 mm tall](stl/btbooks-epicyon-c-display.zip) |
@@ -966,8 +966,8 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Patriarch PTH-081 | Unit designer: Captain. | [Mini, 27 mm tall](stl/solaris7-bay-patriarch-pth-081-mini.zip)<br>[Display, 97 mm tall](stl/solaris7-bay-patriarch-pth-081-display.zip) |
 | Patroller BAT-5R | Unit designer: Lion. | [Mini, 20 mm tall](stl/bcg3025-patroller-bat-5r-mini.zip)<br>[Display, 69 mm tall](stl/bcg3025-patroller-bat-5r-display.zip) |
 | Pawn Crab PC-1A1 | Unit designer: Shotaro and M-Suzuki. | [Mini, 22 mm tall](stl/bcg3025-pawn-crab-pc-1a1-mini.zip)<br>[Display, 77 mm tall](stl/bcg3025-pawn-crab-pc-1a1-display.zip) |
-| Peacemaker | Unit designer: Ashley of Paint it Pink. | [Mini, 25 mm tall](stl/mektek-peacemaker-mini.zip)<br>[Display, 90 mm tall](stl/mektek-peacemaker-display.zip) |
 | Peacemaker BWI-X | Unit designer: verybad. | [Mini, 48 mm tall](stl/peacemaker-mini.zip)<br>[Display, 170 mm tall](stl/peacemaker-display.zip) |
+| Peacemaker PCM-0R | Unit designer: Ashley of Paint it Pink. | [Mini, 25 mm tall](stl/mektek-peacemaker-mini.zip)<br>[Display, 90 mm tall](stl/mektek-peacemaker-display.zip) |
 | Penetrate CAN-T | Unit designer: S. W. | [Mini, 24 mm tall](stl/fw-can-t-penetrate-mini.zip)<br>[Display, 83 mm tall](stl/fw-can-t-penetrate-display.zip) |
 | Peng TJS-1HP | Unit designer: derelinqueren. | [Mini, 25 mm tall](stl/solaris7-9354-mini.zip)<br>[Display, 87 mm tall](stl/solaris7-9354-display.zip) |
 | Penguin | Unit designer: Timberwolf. | [Mini, 30 mm tall](stl/penguin-mini.zip)<br>[Display, 107 mm tall](stl/penguin-display.zip) |
@@ -1207,7 +1207,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Spartan SPL-ON | Unit designer: Hajime. | [Mini, 29 mm tall](stl/bcg3025-spartan-spl-on-mini.zip)<br>[Display, 102 mm tall](stl/bcg3025-spartan-spl-on-display.zip) |
 | Spectre Alpha | Unit designer: D. B. | [Mini, 29 mm tall](stl/fw-spectre-alpha-mini.zip)<br>[Display, 102 mm tall](stl/fw-spectre-alpha-display.zip) |
 | Spectre Prime | Unit designer: D. B. | [Mini, 28 mm tall](stl/fw-spectre-prime-mini.zip)<br>[Display, 98 mm tall](stl/fw-spectre-prime-display.zip) |
-| Speedy | Unit designer: Ashley of Paint it Pink. | [Mini, 38 mm tall](stl/mektek-speedy-mini.zip)<br>[Display, 136 mm tall](stl/mektek-speedy-display.zip) |
+| Speedy SPD-0Y | Unit designer: Ashley of Paint it Pink. | [Mini, 38 mm tall](stl/mektek-speedy-mini.zip)<br>[Display, 136 mm tall](stl/mektek-speedy-display.zip) |
 | Spitfire SPF-2A | Unit designer: unknown. | [Mini, 24 mm tall](stl/solaris7-file-spitfire6431-mini.zip)<br>[Display, 83 mm tall](stl/solaris7-file-spitfire6431-display.zip) |
 | Spore Spewer SPS-1Y | Unit designer: mik. | [Mini, 24 mm tall](stl/solaris7-15104-mini.zip)<br>[Display, 86 mm tall](stl/solaris7-15104-display.zip) |
 | Springsteen NAS-50 | Unit designer: Queek One-Eye. | [Mini, 28 mm tall](stl/solaris7-8977-mini.zip)<br>[Display, 100 mm tall](stl/solaris7-8977-display.zip) |
@@ -1568,6 +1568,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Gabion GBN-2S: dug in, gun raised | Unit designer: Salvage Rights Archive Team. | [Mini, 28 mm tall](stl/gabiond-mini.zip)<br>[Display, 99 mm tall](stl/gabiond-display.zip) |
 | Gabriel 2830 | Unit designer: James Shirley. | [Mini, 1 part for an official Gabriel 18 mm long](stl/clan2830-gabriel-mini.zip) |
 | Gadfly | Unit designer: Undertaker. | [Mini, 18 mm tall](stl/solaris7-vehicle-509-mini.zip)<br>[Display, 62 mm tall](stl/solaris7-vehicle-509-display.zip) |
+| Galleon Armored Car | Unit designer: MT.fuji. | [Mini, 1 part for an official Galleon 32 mm long](stl/bcg3025-galleon-armored-car-mini.zip) |
 | Gauss Howitzer | Unit designer: K. L. | [Mini, 20 mm tall](stl/fw-gauss-howitzer-mini.zip)<br>[Display, 70 mm tall](stl/fw-gauss-howitzer-display.zip) |
 | Gauss Platform | Unit designer: K. N. | [Mini, 21 mm tall](stl/fw-gauss-platform-mini.zip)<br>[Display, 74 mm tall](stl/fw-gauss-platform-display.zip) |
 | Geryon Superheavy Tank | Unit designer: Shrike. | [Mini, 24 mm tall](stl/geryon-mini.zip)<br>[Display, 86 mm tall](stl/geryon-display.zip) |
