@@ -9,7 +9,6 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | "Guardian" XX-2X | Unit designer: Stolen_Thunder. | [Mini, 19 mm tall](stl/solaris7-6694-mini.zip)<br>[Display, 66 mm tall](stl/solaris7-6694-display.zip) |
 | "Rebel" XX-1X | Unit designer: Stolen_Thunder. | [Mini, 18 mm tall](stl/solaris7-6681-mini.zip)<br>[Display, 63 mm tall](stl/solaris7-6681-display.zip) |
 | Acer | Unit designer: unknown. | [Mini, 22 mm tall](stl/solaris7-file-acer938-mini.zip)<br>[Display, 76 mm tall](stl/solaris7-file-acer938-display.zip) |
-| Achilles ACH-1A | Unit designer: B. D. | [Mini, 27 mm tall](stl/fw-ach-1a-mini.zip)<br>[Display, 94 mm tall](stl/fw-ach-1a-display.zip) |
 | Acolye PL004 | Unit designer: Prince. | [Mini, 26 mm tall](stl/solaris7-bay-the-platform-004-acolyte-mini.zip)<br>[Display, 92 mm tall](stl/solaris7-bay-the-platform-004-acolyte-display.zip) |
 | Adze | Unit designer: Lonely Coyote. | [Mini, 24 mm tall](stl/solaris7-article-adze-mini.zip)<br>[Display, 86 mm tall](stl/solaris7-article-adze-display.zip) |
 | Aescylus AY5-P | Unit designer: Toodles. | [Mini, 26 mm tall](stl/solaris7-8061-mini.zip)<br>[Display, 92 mm tall](stl/solaris7-8061-display.zip) |
@@ -84,7 +83,6 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Barfight VMX-1 | Unit designer: Rage Mage. | [Mini, 36 mm tall](stl/solaris7-bay-nb-barfight-vmx-1-mini.zip)<br>[Display, 126 mm tall](stl/solaris7-bay-nb-barfight-vmx-1-display.zip) |
 | Barracuda BKD-01A1 | Unit designer: M-Suzuki. | [Mini, 30 mm tall](stl/bcg3025-barracuda-bkd-01a1-mini.zip)<br>[Display, 105 mm tall](stl/bcg3025-barracuda-bkd-01a1-display.zip) |
 | Barracuda BKD-01A2 | Unit designer: M-Suzuki. | [Mini, 29 mm tall](stl/bcg3025-barracuda-bkd-01a2-mini.zip)<br>[Display, 102 mm tall](stl/bcg3025-barracuda-bkd-01a2-display.zip) |
-| Barramundi BMN-D1 | Unit designer: RHDMiniatures. | [Mini, 25 mm tall](stl/outreach-bmn-d1-mini.zip)<br>[Display, 87 mm tall](stl/outreach-bmn-d1-display.zip) |
 | Barrow-Wight WGHT-3B | Unit designer: unknown. | [Mini, 26 mm tall](stl/solaris7-file-barrow-wight6368-mini.zip)<br>[Display, 91 mm tall](stl/solaris7-file-barrow-wight6368-display.zip) |
 | Barsark A | Unit designer: Snowjeepney. | [Mini, 26 mm tall](stl/solaris7-bay-barsark-a-mini.zip)<br>[Display, 90 mm tall](stl/solaris7-bay-barsark-a-display.zip) |
 | Barsark B | Unit designer: Snowjeepney. | [Mini, 24 mm tall](stl/solaris7-bay-barsark-b-mini.zip)<br>[Display, 86 mm tall](stl/solaris7-bay-barsark-b-display.zip) |
@@ -117,13 +115,11 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Black Gorilla B | Unit designer: G. W. D. | [Mini, 25 mm tall](stl/fw-black-gorilla-b-mini.zip)<br>[Display, 88 mm tall](stl/fw-black-gorilla-b-display.zip) |
 | Black Gorilla Prime | Unit designer: G. W. D. | [Mini, 24 mm tall](stl/fw-black-gorilla-prime-mini.zip)<br>[Display, 85 mm tall](stl/fw-black-gorilla-prime-display.zip) |
 | Black Hound BLH-6D | Unit designer: M-Suzuki. | [Mini, 24 mm tall](stl/bcg3025-black-hound-blh-6d-mini.zip)<br>[Display, 83 mm tall](stl/bcg3025-black-hound-blh-6d-display.zip) |
-| Black Widow | Unit designer: unknown. | [Mini, 26 mm tall](stl/fw-black-widow-mini.zip)<br>[Display, 93 mm tall](stl/fw-black-widow-display.zip) |
 | Black Widow BW-7A | Unit designer: Akula. | [Mini, 32 mm tall](stl/blackwidow-mini.zip)<br>[Display, 115 mm tall](stl/blackwidow-display.zip) |
 | Black Widow BW7-A2 | Unit designer: Akula. | [Mini, 33 mm tall](stl/blackwidow2-mini.zip)<br>[Display, 116 mm tall](stl/blackwidow2-display.zip) |
 | BlackFoot GZT-BLF-91 | Unit designer: Fang. | [Mini, 27 mm tall](stl/solaris7-10013-mini.zip)<br>[Display, 94 mm tall](stl/solaris7-10013-display.zip) |
 | Blackguard BG7-A | Unit designer: unknown. | [Mini, 24 mm tall](stl/solaris7-file-blackguard-3236-mini.zip)<br>[Display, 84 mm tall](stl/solaris7-file-blackguard-3236-display.zip) |
 | BlackShark BRX-2 | Unit designer: Toodles. | [Mini, 27 mm tall](stl/solaris7-8278-mini.zip)<br>[Display, 96 mm tall](stl/solaris7-8278-display.zip) |
-| Blaster | Unit designer: H. B. | [Mini, 22 mm tall](stl/fw-blaster-mini.zip)<br>[Display, 77 mm tall](stl/fw-blaster-display.zip) |
 | Blaster BTR-3U | Unit designer: MT.fuji. | [Mini, 31 mm tall](stl/bcg3025-blaster-btr-3u-mini.zip)<br>[Display, 110 mm tall](stl/bcg3025-blaster-btr-3u-display.zip) |
 | Blaster RFL-3N-B2 | Unit designer: Nathaniel Dragon. | [Mini, 23 mm tall](stl/dragonshobbies-blaster-rfl-3n-b2-mini.zip)<br>[Display, 82 mm tall](stl/dragonshobbies-blaster-rfl-3n-b2-display.zip) |
 | Blazer BLZ-3R | Unit designer: Einherjar. | [Mini, 27 mm tall](stl/solaris7-18804-mini.zip)<br>[Display, 95 mm tall](stl/solaris7-18804-display.zip) |
@@ -147,7 +143,6 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Bloody Kaiser BLD-3K | Unit designer: 朽木. | [Mini, 32 mm tall](stl/bcg3025-bloody-kaiser-bld-3k-mini.zip)<br>[Display, 115 mm tall](stl/bcg3025-bloody-kaiser-bld-3k-display.zip) |
 | Bloody Slaughter XBLD-2S | Unit designer: 朽木. | [Mini, 25 mm tall](stl/bcg3025-bloody-slaughter-xbld-2s-mini.zip)<br>[Display, 87 mm tall](stl/bcg3025-bloody-slaughter-xbld-2s-display.zip) |
 | Blowback LWK-2B | Unit designer: MT.fuji. | [Mini, 27 mm tall](stl/bcg3025-blowback-lwk-2b-mini.zip)<br>[Display, 95 mm tall](stl/bcg3025-blowback-lwk-2b-display.zip) |
-| Blower | Unit designer: H. B. | [Mini, 22 mm tall](stl/fw-blower-mini.zip)<br>[Display, 78 mm tall](stl/fw-blower-display.zip) |
 | Blue Jay BLU-2J | Unit designer: Wallace-Stone. | [Mini, 25 mm tall](stl/solaris7-8729-mini.zip)<br>[Display, 88 mm tall](stl/solaris7-8729-display.zip) |
 | Blue Jay BLU-6J | Unit designer: Wallace-Stone. | [Mini, 25 mm tall](stl/solaris7-8731-mini.zip)<br>[Display, 87 mm tall](stl/solaris7-8731-display.zip) |
 | Blue River BLR-R1 | Unit designer: Hajime. | [Mini, 29 mm tall](stl/bcg3025-blue-river-blr-r1-mini.zip)<br>[Display, 104 mm tall](stl/bcg3025-blue-river-blr-r1-display.zip) |
@@ -251,7 +246,6 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Condor CDR-7 Alpha | Unit designer: Hajime. | [Mini, 34 mm tall](stl/bcg3025-condor-cdr-7-alpha-mini.zip)<br>[Display, 122 mm tall](stl/bcg3025-condor-cdr-7-alpha-display.zip) |
 | Confab CON-25C | Unit designer: Knightmare. | [Mini, 20 mm tall](stl/solaris7-13278-mini.zip)<br>[Display, 69 mm tall](stl/solaris7-13278-display.zip) |
 | Conqueror CC1B | Unit designer: H. B. | [Mini, 26 mm tall](stl/fw-cc1b-mini.zip)<br>[Display, 90 mm tall](stl/fw-cc1b-display.zip) |
-| Conqueror Q-5 | Unit designer: H. B. | [Mini, 25 mm tall](stl/fw-q-5-mini.zip)<br>[Display, 88 mm tall](stl/fw-q-5-display.zip) |
 | Conquistador CNQ-4R | Unit designer: M. H. | [Mini, 25 mm tall](stl/fw-cnq-4r-mini.zip)<br>[Display, 88 mm tall](stl/fw-cnq-4r-display.zip) |
 | Contest Mech CM | Unit designer: L_Skull_Death2. | [Mini, 24 mm tall](stl/solaris7-forum-contest-mech-cm-mini.zip)<br>[Display, 84 mm tall](stl/solaris7-forum-contest-mech-cm-display.zip) |
 | Cornugon AS-NAS1 | Unit designer: Queek One-Eye. | [Mini, 31 mm tall](stl/solaris7-8983-mini.zip)<br>[Display, 114 mm tall](stl/solaris7-8983-display.zip) |
@@ -267,7 +261,6 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Crucible CRB-1L | Unit designer: Lonely Coyote. | [Mini, 21 mm tall](stl/solaris7-2577-mini.zip)<br>[Display, 73 mm tall](stl/solaris7-2577-display.zip) |
 | Cruel Wind CRW-1B | Unit designer: Foresta. | [Mini, 27 mm tall](stl/bcg3025-cruel-wind-crw-1b-mini.zip)<br>[Display, 95 mm tall](stl/bcg3025-cruel-wind-crw-1b-display.zip) |
 | Cruise Chaser CRC-1E | Unit designer: M-Suzuki. | [Mini, 26 mm tall](stl/bcg3025-cruise-chaser-crc-1e-mini.zip)<br>[Display, 92 mm tall](stl/bcg3025-cruise-chaser-crc-1e-display.zip) |
-| Crusher CRH-6R | Unit designer: unknown. | [Mini, 27 mm tall](stl/fw-crh-6r-mini.zip)<br>[Display, 96 mm tall](stl/fw-crh-6r-display.zip) |
 | Crusher CRT-2A | Unit designer: FALCON. | [Mini, 28 mm tall](stl/bcg3025-crusher-crt-2a-mini.zip)<br>[Display, 100 mm tall](stl/bcg3025-crusher-crt-2a-display.zip) |
 | Cthulu CTH-3N | Unit designer: Vejut. | [Mini, 25 mm tall](stl/solaris7-bay-nb-cthulu-cth-3n-mini.zip)<br>[Display, 89 mm tall](stl/solaris7-bay-nb-cthulu-cth-3n-display.zip) |
 | Cuirassier CRR1-O A | Unit designer: OdMagnus. | [Mini, 23 mm tall](stl/solaris7-1452-a-mini.zip)<br>[Display, 80 mm tall](stl/solaris7-1452-a-display.zip) |
@@ -431,8 +424,6 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Full Tower FTW-03 | Unit designer: Shotaro. | [Mini, 37 mm tall](stl/bcg3025-full-tower-ftw-03-mini.zip)<br>[Display, 132 mm tall](stl/bcg3025-full-tower-ftw-03-display.zip) |
 | Furey AIH- | Unit designer: unknown. | [Mini, 27 mm tall](stl/solaris7-file-furey2951-mini.zip)<br>[Display, 95 mm tall](stl/solaris7-file-furey2951-display.zip) |
 | Furious Penguin | Unit designer: Snow Cheetah. | [Mini, 29 mm tall](stl/furiouspenguin-mini.zip)<br>[Display, 102 mm tall](stl/furiouspenguin-display.zip) |
-| Fury Gauss | Unit designer: unknown. | [Mini, 25 mm tall](stl/fw-fury-gauss-mini.zip)<br>[Display, 87 mm tall](stl/fw-fury-gauss-display.zip) |
-| Fury Pulse | Unit designer: unknown. | [Mini, 24 mm tall](stl/fw-fury-pulse-mini.zip)<br>[Display, 86 mm tall](stl/fw-fury-pulse-display.zip) |
 | G.S. Basic | Unit designer: Ek chuah. | [Mini, 22 mm tall](stl/solaris7-3243-mini.zip)<br>[Display, 79 mm tall](stl/solaris7-3243-display.zip) |
 | G.S. Wild Weasel | Unit designer: Ek chuah. | [Mini, 26 mm tall](stl/solaris7-3169-mini.zip)<br>[Display, 93 mm tall](stl/solaris7-3169-display.zip) |
 | Gaeas Haken GRH-3E | Unit designer: MT.fuji. | [Mini, 23 mm tall](stl/bcg3025-gaeas-haken-grh-3e-mini.zip)<br>[Display, 82 mm tall](stl/bcg3025-gaeas-haken-grh-3e-display.zip) |
@@ -457,13 +448,11 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Gecko GK-7-N | Unit designer: Shrike. | [Mini, 35 mm tall](stl/gecko-mini.zip)<br>[Display, 125 mm tall](stl/gecko-display.zip) |
 | General Havoc | Unit designer: godmoo. | [Mini, 28 mm tall](stl/solaris7-15108-mini.zip)<br>[Display, 98 mm tall](stl/solaris7-15108-display.zip) |
 | Gentle Ben 101A | Unit designer: Dave Wright. | [Mini, 29 mm tall](stl/dragonshobbies-gentle-ben-101a-mini.zip)<br>[Display, 103 mm tall](stl/dragonshobbies-gentle-ben-101a-display.zip) |
-| Giant | Unit designer: unknown. | [Mini, 25 mm tall](stl/heavybattle-giant-mini.zip)<br>[Display, 89 mm tall](stl/heavybattle-giant-display.zip) |
 | Giant Buster GBT-70 | Unit designer: Hajime. | [Mini, 28 mm tall](stl/bcg3025-giant-buster-gbt-70-mini.zip)<br>[Display, 99 mm tall](stl/bcg3025-giant-buster-gbt-70-display.zip) |
 | Gilman GLM-3N | Unit designer: Rifleman Taro. | [Mini, 27 mm tall](stl/bcg3025-gilman-glm-3n-mini.zip)<br>[Display, 94 mm tall](stl/bcg3025-gilman-glm-3n-display.zip) |
 | Gishi GS-1T | Unit designer: unknown. | [Mini, 26 mm tall](stl/solaris7-file-gishi1876-mini.zip)<br>[Display, 93 mm tall](stl/solaris7-file-gishi1876-display.zip) |
 | Gjallar GLR-01 | Unit designer: 松島(弟). | [Mini, 30 mm tall](stl/bcg3025-gjallar-glr-01-mini.zip)<br>[Display, 108 mm tall](stl/bcg3025-gjallar-glr-01-display.zip) |
 | Gladius Maximus GLM-1-X | Unit designer: Samak. | [Mini, 29 mm tall](stl/solaris7-6658-mini.zip)<br>[Display, 103 mm tall](stl/solaris7-6658-display.zip) |
-| Glaive | Unit designer: B. U. | [Mini, 27 mm tall](stl/fw-glaive-mini.zip)<br>[Display, 96 mm tall](stl/fw-glaive-display.zip) |
 | Glowworm GLM-1W | Unit designer: true grit. | [Mini, 22 mm tall](stl/solaris7-bay-nb-glowworm-glm-1w-mini.zip)<br>[Display, 75 mm tall](stl/solaris7-bay-nb-glowworm-glm-1w-display.zip) |
 | Goat GTO-66GE | Unit designer: Cowboy. | [Mini, 26 mm tall](stl/solaris7-8895-mini.zip)<br>[Display, 92 mm tall](stl/solaris7-8895-display.zip) |
 | God | Unit designer: T.K. | [Mini, 29 mm tall](stl/rgm-god-mini.zip)<br>[Display, 102 mm tall](stl/rgm-god-display.zip) |
@@ -480,7 +469,6 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Goliath Scorpion Omni Configuration E | Unit designer: master arminas. | [Mini, 22 mm tall](stl/solaris7-12187-configuration-e-mini.zip)<br>[Display, 77 mm tall](stl/solaris7-12187-configuration-e-display.zip) |
 | Goliath Scorpion Omni Configuration F | Unit designer: master arminas. | [Mini, 25 mm tall](stl/solaris7-12187-configuration-f-mini.zip)<br>[Display, 87 mm tall](stl/solaris7-12187-configuration-f-display.zip) |
 | Goliath Scorpion Omni Prime | Unit designer: master arminas. | [Mini, 28 mm tall](stl/solaris7-12187-prime-mini.zip)<br>[Display, 98 mm tall](stl/solaris7-12187-prime-display.zip) |
-| Grabber | Unit designer: H. B. | [Mini, 26 mm tall](stl/fw-grabber-mini.zip)<br>[Display, 92 mm tall](stl/fw-grabber-display.zip) |
 | Grandes GRD-9E | Unit designer: M-Suzuki. | [Mini, 25 mm tall](stl/bcg3025-grandes-grd-9e-mini.zip)<br>[Display, 88 mm tall](stl/bcg3025-grandes-grd-9e-display.zip) |
 | Gravestone GRV-S0 | Unit designer: Hajime. | [Mini, 29 mm tall](stl/bcg3025-gravestone-grv-s0-mini.zip)<br>[Display, 103 mm tall](stl/bcg3025-gravestone-grv-s0-display.zip) |
 | Great Bird ks1-3y | Unit designer: Toodles. | [Mini, 27 mm tall](stl/solaris7-7836-mini.zip)<br>[Display, 96 mm tall](stl/solaris7-7836-display.zip) |
@@ -570,12 +558,12 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Heretic | Unit designer: Timberwolf. | [Mini, 32 mm tall](stl/heretic-mini.zip)<br>[Display, 115 mm tall](stl/heretic-display.zip) |
 | Hi-Clops HCL-PX | Unit designer: Lonely Coyote. | [Mini, 26 mm tall](stl/solaris7-2582-mini.zip)<br>[Display, 92 mm tall](stl/solaris7-2582-display.zip) |
 | High Attacker HAT-1 | Unit designer: Boomer. | [Mini, 28 mm tall](stl/bcg3025-high-attacker-hat-1-mini.zip)<br>[Display, 98 mm tall](stl/bcg3025-high-attacker-hat-1-display.zip) |
+| Hippakontista HKA-26 | Unit designer: icehellion. | [Mini, 41 mm tall](stl/solaris7-bay-nb-hippakontista-hka-26-mini.zip)<br>[Display, 148 mm tall](stl/solaris7-bay-nb-hippakontista-hka-26-display.zip) |
 | Hippogriff HPG-7R | Unit designer: MT.fuji. | [Mini, 24 mm tall](stl/bcg3025-hippogriff-hpg-7r-mini.zip)<br>[Display, 85 mm tall](stl/bcg3025-hippogriff-hpg-7r-display.zip) |
 | Hippogryph HPG 2 | Unit designer: Fahrertuer. | [Mini, 24 mm tall](stl/solaris7-8689-mini.zip)<br>[Display, 85 mm tall](stl/solaris7-8689-display.zip) |
 | Hobgoblin HBGB-2N | Unit designer: Wallace-Stone. | [Mini, 26 mm tall](stl/solaris7-8736-mini.zip)<br>[Display, 91 mm tall](stl/solaris7-8736-display.zip) |
 | Hobgoblin HBGB-5N | Unit designer: Wallace-Stone. | [Mini, 25 mm tall](stl/solaris7-8741-mini.zip)<br>[Display, 90 mm tall](stl/solaris7-8741-display.zip) |
 | Hoplomachus HS-9H | Unit designer: Samak. | [Mini, 27 mm tall](stl/solaris7-bay-nb-hoplomachus-hs-9h-mini.zip)<br>[Display, 96 mm tall](stl/solaris7-bay-nb-hoplomachus-hs-9h-display.zip) |
-| Hopper HP-1 | Unit designer: H. B. | [Mini, 21 mm tall](stl/fw-hopper-mini.zip)<br>[Display, 74 mm tall](stl/fw-hopper-display.zip) |
 | Hopper HPR-1SW | Unit designer: Perrin42. | [Mini, 36 mm tall](stl/hopper-mini.zip)<br>[Display, 126 mm tall](stl/hopper-display.zip) |
 | Horizon P1 | Unit designer: Warlock. | [Mini, 19 mm tall](stl/solaris7-2319-standard-mini.zip)<br>[Display, 68 mm tall](stl/solaris7-2319-standard-display.zip) |
 | Horizon P2 | Unit designer: Warlock. | [Mini, 17 mm tall](stl/solaris7-2319-p2-mini.zip)<br>[Display, 61 mm tall](stl/solaris7-2319-p2-display.zip) |
@@ -710,9 +698,6 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Kusari-Gama KSN-K1 (C3) | Unit designer: J.T. | [Mini, 25 mm tall](stl/rgm-ksn-k1-c3-mini.zip)<br>[Display, 89 mm tall](stl/rgm-ksn-k1-c3-display.zip) |
 | Kyriotate KYR-4AL | Unit designer: Santander. | [Mini, 27 mm tall](stl/solaris7-2834-mini.zip)<br>[Display, 95 mm tall](stl/solaris7-2834-display.zip) |
 | Labrys LBS-1MC | Unit designer: Sturm-Krahe. | [Mini, 27 mm tall](stl/solaris7-15082-mini.zip)<br>[Display, 95 mm tall](stl/solaris7-15082-display.zip) |
-| Labyrinth LBY-4D | Unit designer: G. D. | [Mini, 25 mm tall](stl/fw-lby-4d-mini.zip)<br>[Display, 88 mm tall](stl/fw-lby-4d-display.zip) |
-| Labyrinth LBY-4D (LB 10-X) | Unit designer: G. D. | [Mini, 25 mm tall](stl/fw-lby-4d-lb-mini.zip)<br>[Display, 88 mm tall](stl/fw-lby-4d-lb-display.zip) |
-| Labyrinth LBY-4D (machine gun) | Unit designer: G. D. | [Mini, 25 mm tall](stl/fw-lby-4d-mg-mini.zip)<br>[Display, 87 mm tall](stl/fw-lby-4d-mg-display.zip) |
 | Lamia LMA-3 | Unit designer: Kit. | [Mini, 26 mm tall](stl/solaris7-8297-mini.zip)<br>[Display, 93 mm tall](stl/solaris7-8297-display.zip) |
 | Lamia MKII LMA-3 MKII | Unit designer: Kit. | [Mini, 24 mm tall](stl/solaris7-8618-mini.zip)<br>[Display, 83 mm tall](stl/solaris7-8618-display.zip) |
 | Lamprey LPR-3Y | Unit designer: Lonely Coyote. | [Mini, 26 mm tall](stl/solaris7-9073-mini.zip)<br>[Display, 91 mm tall](stl/solaris7-9073-display.zip) |
@@ -888,7 +873,6 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Nighthawk NGH-HW | Unit designer: toon. | [Mini, 25 mm tall](stl/bcg3025-nighthawk-ngh-hw-mini.zip)<br>[Display, 89 mm tall](stl/bcg3025-nighthawk-ngh-hw-display.zip) |
 | Nightmare Prime | Unit designer: MechWarriorfreak. | [Mini, 27 mm tall](stl/solaris7-15079-mini.zip)<br>[Display, 96 mm tall](stl/solaris7-15079-display.zip) |
 | Nightmare STG-3R-N1 | Unit designer: Beth Bird. | [Mini, 16 mm tall](stl/dragonshobbies-nightmare-stg-3r-n1-mini.zip)<br>[Display, 57 mm tall](stl/dragonshobbies-nightmare-stg-3r-n1-display.zip) |
-| Ninja NNJ-1B | Unit designer: R. T. | [Mini, 26 mm tall](stl/fw-nnj-1b-mini.zip)<br>[Display, 92 mm tall](stl/fw-nnj-1b-display.zip) |
 | Nip N-1P | Unit designer: User D.W. | [Mini, 26 mm tall](stl/solaris7-18930-mini.zip)<br>[Display, 91 mm tall](stl/solaris7-18930-display.zip) |
 | Nogard N-6RD | Unit designer: Madlizardx. | [Mini, 25 mm tall](stl/solaris7-bay-disgruntled-reptilian-amalgamated-designs-mini.zip)<br>[Display, 88 mm tall](stl/solaris7-bay-disgruntled-reptilian-amalgamated-designs-display.zip) |
 | Nomad NM-K-3M | Unit designer: unknown. | [Mini, 22 mm tall](stl/solaris7-file-nomad625-mini.zip)<br>[Display, 77 mm tall](stl/solaris7-file-nomad625-display.zip) |
@@ -1232,7 +1216,6 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Strelkovy SAW-002 | Unit designer: Queek One-Eye. | [Mini, 30 mm tall](stl/solaris7-8990-mini.zip)<br>[Display, 108 mm tall](stl/solaris7-8990-display.zip) |
 | Strike STL-1K | Unit designer: GALS. | [Mini, 27 mm tall](stl/bcg3025-strike-stl-1k-mini.zip)<br>[Display, 95 mm tall](stl/bcg3025-strike-stl-1k-display.zip) |
 | Striker STE-5K | Unit designer: MT.fuji. | [Mini, 27 mm tall](stl/bcg3025-striker-ste-5k-mini.zip)<br>[Display, 96 mm tall](stl/bcg3025-striker-ste-5k-display.zip) |
-| Stryker STH-1A | Unit designer: B. H. and K. L. | [Mini, 21 mm tall](stl/fw-sth-1a-mini.zip)<br>[Display, 74 mm tall](stl/fw-sth-1a-display.zip) |
 | Sturmpanther PNT-9S | Unit designer: Rifleman Taro. | [Mini, 27 mm tall](stl/bcg3025-sturmpanther-pnt-9s-mini.zip)<br>[Display, 95 mm tall](stl/bcg3025-sturmpanther-pnt-9s-display.zip) |
 | Succubus ICS-IS | Unit designer: Lycaon. | [Mini, 24 mm tall](stl/solaris7-5191-mini.zip)<br>[Display, 85 mm tall](stl/solaris7-5191-display.zip) |
 | Suicide SUD-3X | Unit designer: unknown. | [Mini, 20 mm tall](stl/solaris7-file-suicide181-mini.zip)<br>[Display, 69 mm tall](stl/solaris7-file-suicide181-display.zip) |
@@ -1343,11 +1326,8 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Tundra TND-5R | Unit designer: Wallace-Stone. | [Mini, 23 mm tall](stl/solaris7-8725-mini.zip)<br>[Display, 80 mm tall](stl/solaris7-8725-display.zip) |
 | Turquoise TRQ-SE3 | Unit designer: Snow Cheetah. | [Mini, 38 mm tall](stl/turquoise-mini.zip)<br>[Display, 136 mm tall](stl/turquoise-display.zip) |
 | Tyny | Unit designer: Beth Bird. | [Mini, 23 mm tall](stl/dragonshobbies-tyny-mini.zip)<br>[Display, 80 mm tall](stl/dragonshobbies-tyny-display.zip) |
-| Typhoon LRM | Unit designer: unknown. | [Mini, 26 mm tall](stl/fw-typhoon-lrm-mini.zip)<br>[Display, 90 mm tall](stl/fw-typhoon-lrm-display.zip) |
-| Typhoon NARC | Unit designer: unknown. | [Mini, 26 mm tall](stl/fw-typhoon-narc-mini.zip)<br>[Display, 90 mm tall](stl/fw-typhoon-narc-display.zip) |
 | Tyr TR-275 | Unit designer: Spartan. | [Mini, 26 mm tall](stl/solaris7-4461-mini.zip)<br>[Display, 90 mm tall](stl/solaris7-4461-display.zip) |
 | Tyrant TYN-4T | Unit designer: Lonely Coyote. | [Mini, 26 mm tall](stl/solaris7-8401-mini.zip)<br>[Display, 92 mm tall](stl/solaris7-8401-display.zip) |
-| Undertaker UNDTKR-S | Unit designer: unknown. | [Mini, 25 mm tall](stl/puntonadir-undertaker-undtkr-s-mini.zip)<br>[Display, 89 mm tall](stl/puntonadir-undertaker-undtkr-s-display.zip) |
 | Urban Champion UC-03S | Unit designer: Shotaro. | [Mini, 36 mm tall](stl/bcg3025-urban-champion-uc-03s-mini.zip)<br>[Display, 129 mm tall](stl/bcg3025-urban-champion-uc-03s-display.zip) |
 | Urban Guardian I UG-R100 | Unit designer: Rifleman Taro. | [Mini, 25 mm tall](stl/bcg3025-urban-guardian-i-ug-r100-mini.zip)<br>[Display, 89 mm tall](stl/bcg3025-urban-guardian-i-ug-r100-display.zip) |
 | Urian URN-5I | Unit designer: Sven Fuhrken. | [Mini, 29 mm tall](stl/oldbt-urn-5i-mini.zip)<br>[Display, 102 mm tall](stl/oldbt-urn-5i-display.zip) |
@@ -1448,7 +1428,6 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Yellowjacket YLJ-3 | Unit designer: unknown. | [Mini, 19 mm tall](stl/solaris7-bay-lionel-yellowjacket-ylj-3-mini.zip)<br>[Display, 67 mm tall](stl/solaris7-bay-lionel-yellowjacket-ylj-3-display.zip) |
 | Yogi | Unit designer: Rufino Pisano. | [Mini, 24 mm tall](stl/dragonshobbies-yogi-mini.zip)<br>[Display, 83 mm tall](stl/dragonshobbies-yogi-display.zip) |
 | Yojimbo Ein YZB-1N | Unit designer: Shotaro. | [Mini, 25 mm tall](stl/bcg3025-yojimbo-ein-yzb-1n-mini.zip)<br>[Display, 90 mm tall](stl/bcg3025-yojimbo-ein-yzb-1n-display.zip) |
-| Yokozuna YKZ-A-01 | Unit designer: unknown. | [Mini, 24 mm tall](stl/puntonadir-yokozuna-ykz-a-01-mini.zip)<br>[Display, 84 mm tall](stl/puntonadir-yokozuna-ykz-a-01-display.zip) |
 | Yorei YOR-2E | Unit designer: unknown. | [Mini, 24 mm tall](stl/solaris7-file-yorei1210-mini.zip)<br>[Display, 83 mm tall](stl/solaris7-file-yorei1210-display.zip) |
 | Yuhhar ECN-31m | Unit designer: 中村渠由紀. | [Mini, 28 mm tall](stl/bcg3025-yuhhar-ecn-31m-mini.zip)<br>[Display, 98 mm tall](stl/bcg3025-yuhhar-ecn-31m-display.zip) |
 | Yuhharba ECN-32l | Unit designer: 中村渠由紀. | [Mini, 27 mm tall](stl/bcg3025-yuhharba-ecn-32l-mini.zip)<br>[Display, 95 mm tall](stl/bcg3025-yuhharba-ecn-32l-display.zip) |
@@ -1465,8 +1444,8 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Unit | Credit | Files |
 | --- | --- | --- |
 | Anaconda AN-7MC | Unit designer: Akula. | [Mini, 26 mm tall](stl/anaconda-mini.zip)<br>[Display, 94 mm tall](stl/anaconda-display.zip) |
-| Ashigaru ASG-2A | Unit designer: B.A. | [Mini, 16 mm tall](stl/heavybattle-asg-2a-mini.zip)<br>[Display, 54 mm tall](stl/heavybattle-asg-2a-display.zip) |
-| Ashigaru ASG-2B | Unit designer: B.A. | [Mini, 16 mm tall](stl/heavybattle-asg-2b-mini.zip)<br>[Display, 54 mm tall](stl/heavybattle-asg-2b-display.zip) |
+| Ashigaru ASG-2A | Unit designer: B.A. | [Mini, 14 mm tall](stl/heavybattle-asg-2a-mini.zip)<br>[Display, 47 mm tall](stl/heavybattle-asg-2a-display.zip) |
+| Ashigaru ASG-2B | Unit designer: B.A. | [Mini, 14 mm tall](stl/heavybattle-asg-2b-mini.zip)<br>[Display, 47 mm tall](stl/heavybattle-asg-2b-display.zip) |
 | Barbican BRB-1 | Unit designer: Salvage Rights Archive Team. | [Mini, 27 mm tall](stl/barbican-mini.zip)<br>[Display, 96 mm tall](stl/barbican-display.zip) |
 | Black Asp BA-12C | Unit designer: Akula. | [Mini, 21 mm tall](stl/blackasp-mini.zip)<br>[Display, 74 mm tall](stl/blackasp-display.zip) |
 | Black Mamba | Unit designer: Snow Cheetah. | [Mini, 25 mm tall](stl/blackmamba-mini.zip)<br>[Display, 87 mm tall](stl/blackmamba-display.zip) |
@@ -1474,7 +1453,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Bushmaster MFV-I2 | Unit designer: David Kennerly. | [Mini, 24 mm tall](stl/bushmaster-mini.zip)<br>[Display, 85 mm tall](stl/bushmaster-display.zip) |
 | Dagger Light Scout | Unit designer: Akula. | [Mini, 16 mm tall](stl/dagger-mini.zip)<br>[Display, 54 mm tall](stl/dagger-display.zip) |
 | Duke DUK-1SR | Unit designer: Salvage Rights Archive Team. From an idea by Tigershark. | [Mini, 20 mm tall](stl/duke-mini.zip)<br>[Display, 71 mm tall](stl/duke-display.zip) |
-| Field Flyer | Unit designer: H. B. | [Mini, 15 mm tall](stl/fw-field-flyer-mini.zip)<br>[Display, 53 mm tall](stl/fw-field-flyer-display.zip) |
+| Field Flyer | Unit designer: H. B. | [Mini, 15 mm tall](stl/fw-field-flyer-mini.zip)<br>[Display, 52 mm tall](stl/fw-field-flyer-display.zip) |
 | Flail 2 | Unit designer: Vereth. | [Mini, 25 mm tall](stl/flail-mini.zip)<br>[Display, 88 mm tall](stl/flail-display.zip) |
 | Gabion GBN-2S | Unit designer: Salvage Rights Archive Team. | [Mini, 22 mm tall](stl/gabion-mini.zip)<br>[Display, 78 mm tall](stl/gabion-display.zip) |
 | Gabion GBN-2S: dug in, gun raised | Unit designer: Salvage Rights Archive Team. | [Mini, 28 mm tall](stl/gabiond-mini.zip)<br>[Display, 99 mm tall](stl/gabiond-display.zip) |
