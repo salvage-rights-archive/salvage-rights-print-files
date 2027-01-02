@@ -169,7 +169,7 @@ Click a file, then its download button. The app's list has a search: [3D print f
 | Blue Jay BLU-6J | Unit designer: Wallace-Stone. | [Mini, 25 mm tall](stl/solaris7-8731-mini.zip)<br>[Display, 87 mm tall](stl/solaris7-8731-display.zip) |
 | Blue River BLR-R1 | Unit designer: Hajime. | [Mini, 29 mm tall](stl/bcg3025-blue-river-blr-r1-mini.zip)<br>[Display, 104 mm tall](stl/bcg3025-blue-river-blr-r1-display.zip) |
 | Blueclaw BLW-6Y | Unit designer: Nuts and Bolts catalog. | [Mini, 23 mm tall](stl/solaris7-bay-nb-blueclaw-blw-6y-mini.zip)<br>[Display, 82 mm tall](stl/solaris7-bay-nb-blueclaw-blw-6y-display.zip) |
-| Bolide BOL-0E | Unit designer: Salvage Rights Archive Team. After a miniature by Ashley Pollard (Paint it Pink). | [Mini, 29 mm tall](stl/mektek-bolide-mini.zip)<br>[Display, 102 mm tall](stl/mektek-bolide-display.zip) |
+| Bolide BOL-1D | Unit designer: Salvage Rights Archive Team. After a miniature by Ashley Pollard (Paint it Pink). | [Mini, 29 mm tall](stl/mektek-bolide-mini.zip)<br>[Display, 102 mm tall](stl/mektek-bolide-display.zip) |
 | Boomslang BSG-A | Unit designer: M. S. | [Mini, 26 mm tall](stl/fw-bsg-a-mini.zip)<br>[Display, 92 mm tall](stl/fw-bsg-a-display.zip) |
 | Bottom Flash BFS-4H | Unit designer: M-Suzuki. | [Mini, 27 mm tall](stl/bcg3025-bottom-flash-bfs-4h-mini.zip)<br>[Display, 97 mm tall](stl/bcg3025-bottom-flash-bfs-4h-display.zip) |
 | Bounty BNT-2A | Unit designer: MT.fuji. | [Mini, 28 mm tall](stl/bcg3025-bounty-bnt-2a-mini.zip)<br>[Display, 98 mm tall](stl/bcg3025-bounty-bnt-2a-display.zip) |
